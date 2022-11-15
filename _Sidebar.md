@@ -1,3 +1,8 @@
 Home <br />
+* Home
 Installation <br />
-Documentation
+* Game Engine
+Documentation <br />
+* Gameplay
+* Arts
+* Sounds
