@@ -487,9 +487,78 @@ Armor only includes the item that the MC wears. All the equipment will have stat
 |     Mythic (red)    |     85    |     68    |     42    |     63    |     77,000    |     61,600    |     15    |     11.25    |
 
 
-
-
 # Weapon Info
+## Weapon base stats
+&nbsp;&nbsp;&nbsp;&nbsp; There are 3 categories of weapons: melee, ranged, hybrid. They both have similar stats but for ranged will have infinite total ammo but limited “capacity”. Ranged weapons can pierce through enemy, while melee weapons can hit multiple entities at once. Hybrid will be the combination of both types.
+
+* Melee:
+   * Attack: base Attack
+   * Attack moves speed: Time (second) it takes to fully complete an attack move.
+   * Durability: Usage time before breaking or become unusable
+   * Reinforce: Overflow repair will be converted into this bar. Boost weapon’s damage when this bar has a value that is bigger than 0
+* Ranged:
+   * Attack: base Attack
+   * Firing rate: RPM (Rounds per minute)
+   * Durability: usage time before breaking or become unusable
+   * Pierce: number of entities the projectile can go through
+   * Reload speed: time it takes to replace the current “mag” with a new one
+   * Capacity: amount of projectile you can shoot before having to go through reload animation
+* Hybrid:
+   * Attack: base Attack
+   * Firing rate: RPM (Rounds per minute).
+   * Attack moves speed: Time (second) it takes to fully complete an attack move.
+   * Durability: usage time before breaking or become unusable
+   * Pierce: number of entities the projectile can go through
+   * Capacity: amount of projectile you can shoot before having to go through reload animation
+
+## Weapon rarity
+&nbsp;&nbsp;&nbsp;&nbsp; Weapon will have a base attack stat and the rarity will add in additional attack stat to the base stat. The [enhancement multiplier](#enhancements) will only apply to the base attack stat. For example, a weapon with a base stat (Melee) stat of 25 with an enhancement of +20 with a legendary rarity will have the total attack of: (25*8) + 100 = 300 attack. For hybrid weapon, you just calculate the total attack of melee and ranged separately and do not add them together.
+
+<ins>**Rarity additional attack**</ins>
+|     Type    |     Melee     |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|     Stat    |     Attack    |  |  |  |  |  |
+|     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
+|     Base Stat   (Melee)    |     +50    |     +50    |     +75    |     +75    |     +100    |     +200    |
+
+|     Type    |     Melee     |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|     Stat    |     Attack    |  |  |  |  |  |
+|     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
+|     Base Stat   (Melee)    |     +50    |     +50    |     +75    |     +75    |     +100    |     +200    |
+
+|     Type    |     Melee     |  |  |  |  |  | |---|---|---|---|---|---|---| |     Stat    |     Attack    |  |  |  |  |  | |     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    | |     Base Stat   (Melee)    |     +50    |     +50    |     +75    |     +75    |     +100    |     +200    |
+
+## Wear and Tear System
+&nbsp;&nbsp;&nbsp;&nbsp; Weapons have a slightly different wear and tear system than that of armor. You don’t need to spend material to repair, but instead, you would either sharpen your bladed weapon or reinforce your blunt weapon using their respective kit. As durability decreases until a certain threshold, debuffs start to occur. You can use repair kit indefinitely, but it takes time to repair, and you can only move around with 20% of your walking speed. If you have 100% durability, you can still use the repair kit, but it will fill up the ‘reinforce’ bar instead. When the enhance bar reaches a certain threshold, buffs will start to occur. Every time a player hits an entity, durability decreases by 0.5%.
+
+<ins>**Repair kits**</ins>
+|     Type    |     Melee     |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|     Stat    |     Attack    |  |  |  |  |  |
+|     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
+|     Base Stat   (Melee)    |     +50    |     +50    |     +75    |     +75    |     +100    |     +200    |
+
+<ins>**Wear and Tear debuffs**</ins>
+|     Wear    |     100% - 75%    |     74% - 50%    |     49% - 25%    |     24% - 0%    |
+|---|---|---|---|---|
+|     Debuffs    |     -0% main stats    |     -5% main stats    |     -10% main stats    |     -20% main stats    |
+
+<ins>**Wear and Tear buffs**</ins>
+|     Wear    |     100% - 75%    |     74% - 50%    |     49% - 25%    |     24% - 0%    |
+|---|---|---|---|---|
+|     Debuffs    |     +20% main stats    |     +15% main stats    |     +10% main stats    |     +5% main stats    |
+
+## Weapon Enhancement
+&nbsp;&nbsp;&nbsp;&nbsp; Weapons will not have substats but instead have perks slots that you can slot runes into it. Total # of rune slots depends on the rarity of the weapon and as you enhance your weapon, more rune slots will be unlocked. Weapons will still be subjected to the same base stats [multiplier](#enhancements)
+
+<ins>**Number of runes slot for weapon**</ins>
+|     Grade    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
+|---|---|---|---|---|---|---|
+|     # of rune slots    |     0    |     1    |     2    |     3    |     4    |     5    |
+
+<ins>**Weapon enhancement**</ins>
+
 
 # Tools Info
 
