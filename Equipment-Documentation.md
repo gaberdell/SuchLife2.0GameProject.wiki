@@ -17,7 +17,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; You must obtain a blueprint first before you craft your equipment. Blueprints for items from Surplus to Legendary can be obtained through research. Mythic item blueprints can only be obtained through doing boss fights. If you do not like equipment that you just craft, you can recycle it to get <ins>**floor(half)**</ins> of the hunting material back. The refund amount increases depending on the blacksmith level of the MC. When calculating the percent reduction on crafting related requirement, always use <ins>**floor()**</ins> to get the final number.
 
 ## Enhancements
-&nbsp;&nbsp;&nbsp;&nbsp; You can enhance your equipment up to +20, and every 4 levels, the sub-stats can either be added in or will be randomly upgraded. Equipment has a [wear and tear system](#wear-and-tear-system). Below is the enhancement chart for all the available rarity. For future-proof, please record the percentage stat increase/new substats.
+&nbsp;&nbsp;&nbsp;&nbsp; You can enhance your equipment up to +20, and every 4 levels, the sub-stats can either be added in or will be randomly upgraded. Equipments will have wear and tear system. Below is the enhancement chart for all the available rarity. For future-proof, please record the percentage stat increase/new substats.
 
 <ins>**Equipment enhancement**</ins>
 |     Grade        |     +4                   |     +8                   |     +12                  |     +16                  |     +20                  |
@@ -88,18 +88,406 @@
 |     +20    |     8x    |     1.45    |
 
 ## Substats Rolling Range calculation
-Adding any new substat through equipment enhancement will be done using this formula: ${1 \over t - n - 1}$, where ‘t’ is the total number of substats, and ‘n’ is the number of substats that is already in that gear and number 1 there is the main stat. You cannot have duplicate substats and the newly added substat cannot be the same as the main stat. For example, a ring has an %Atk main stats and 3 other substats. There are total of 12 substats, including %Atk and 3 other substats. According to the formula, chances of getting a substat x = ${1 \over 12 - 3 - 1}$ = ${1 \over 8}$. As there are more substats, the chance of getting substat ‘x’ will increase.
+&nbsp;&nbsp;&nbsp;&nbsp; Adding any new substat through equipment enhancement will be done using this formula: ${1 \over t - n - 1}$, where ‘t’ is the total number of substats, and ‘n’ is the number of substats that is already in that gear and number 1 there is the main stat. You cannot have duplicate substats and the newly added substat cannot be the same as the main stat. For example, a ring has an %Atk main stats and 3 other substats. There are total of 12 substats, including %Atk and 3 other substats. According to the formula, chances of getting a substat x = ${1 \over 12 - 3 - 1}$ = ${1 \over 8}$. As there are more substats, the chance of getting substat ‘x’ will increase.
 
 ## Substats increase probability
-Attack
+<ins>**Attack**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     20    |     0.5    |     22    |     0.5    |     24    |     0.5    |     26    |     0.5    |     28    |     0.5    |     41    |     0.5    |
+|  |     21    |     0.5    |     23    |     0.5    |     25    |     0.5    |     27    |     0.5    |     29    |     0.5    |     42    |     0.5    |
+|  |     22    |     4    |     24    |     4    |     26    |     4    |     28    |     4    |     30    |     4    |     43    |     4    |
+|  |     23    |     4    |     25    |     4    |     27    |     4    |     29    |     4    |     31    |     4    |     44    |     4    |
+|  |     24    |     4    |     26    |     4    |     28    |     4    |     30    |     4    |     32    |     4    |     45    |     4    |
+|  |     25    |     7    |     27    |     7    |     29    |     7    |     31    |     7    |     33    |     7    |     46    |     7    |
+|  |     26    |     7.5    |     28    |     7.5    |     30    |     7.5    |     32    |     7.5    |     34    |     7.5    |     47    |     7.5    |
+|  |     27    |     7.5    |     29    |     7.5    |     31    |     7.5    |     33    |     7.5    |     35    |     7.5    |     48    |     7.5    |
+|  |     28    |     7.5    |     30    |     7.5    |     32    |     7.5    |     34    |     7.5    |     36    |     7.5    |     49    |     7.5    |
+|  |     29    |     8    |     31    |     8    |     33    |     8    |     35    |     8    |     37    |     8    |     50    |     8    |
+|  |     30    |     7.5    |     32    |     7.5    |     34    |     7.5    |     36    |     7.5    |     38    |     7.5    |     51    |     7.5    |
+|  |     31    |     7.5    |     33    |     7.5    |     35    |     7.5    |     37    |     7.5    |     39    |     7.5    |     52    |     7.5    |
+|  |     32    |     7.5    |     34    |     7.5    |     36    |     7.5    |     38    |     7.5    |     40    |     7.5    |     53    |     7.5    |
+|  |     33    |     7    |     35    |     7    |     37    |     7    |     39    |     7    |     41    |     7    |     54    |     7    |
+|  |     34    |     7    |     36    |     7    |     38    |     7    |     40    |     7    |     42    |     7    |     55    |     7    |
+|  |     35    |     4    |     37    |     4    |     39    |     4    |     41    |     4    |     43    |     4    |     56    |     4    |
+|  |     36    |     4    |     38    |     4    |     40    |     4    |     42    |     4    |     44    |     4    |     57    |     4    |
+|  |     37    |     4    |     39    |     4    |     41    |     4    |     43    |     4    |     45    |     4    |     58    |     4    |
+|  |     38    |     0.5    |     40    |     0.5    |     42    |     0.5    |     44    |     0.5    |     46    |     0.5    |     59    |     0.5    |
+|  |     39    |     0.5    |     41    |     0.5    |     43    |     0.5    |     45    |     0.5    |     47    |     0.5    |     60    |     0.5    |
+
+<ins>**%Attack**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     1    |     33.00    |     1    |     25.00    |     1    |     25.00    |     2    |     25.00    |     3    |     33.00    |     4    |     30.00    |
+|  |     2    |     34.00    |     2    |     25.00    |     2    |     25.00    |     3    |     25.00    |     4    |     34.00    |     5    |     30.00    |
+|  |     3    |     33.00    |     3    |     25.00    |     3    |     25.00    |     4    |     25.00    |     5    |     33.00    |     6    |     30.00    |
+|  |          |          |     4    |     25.00    |     4    |     25.00    |     5    |     25.00    |          |          |     7    |     10.00    |
+|     Total    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |
+
+<ins>**HP**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     220    |     0.5    |     230    |     0.5    |     240    |     0.5    |     250    |     0.5    |     260    |     0.5    |     360    |     0.5    |
+|  |     221    |     1    |     231    |     1    |     241    |     1    |     251    |     1    |     261    |     1    |     361    |     1    |
+|  |     222    |     1    |     232    |     1    |     242    |     1    |     252    |     1    |     262    |     1    |     362    |     1    |
+|  |     223    |     1    |     233    |     1    |     243    |     1    |     253    |     1    |     263    |     1    |     363    |     1    |
+|  |     224    |     1    |     234    |     1    |     244    |     1    |     254    |     1    |     264    |     1    |     364    |     1    |
+|  |     225    |     1.5    |     235    |     1.5    |     245    |     1.5    |     255    |     1.5    |     265    |     1.5    |     365    |     1.5    |
+|  |     226    |     1.5    |     236    |     1.5    |     246    |     1.5    |     256    |     1.5    |     266    |     1.5    |     366    |     1.5    |
+|  |     227    |     1.5    |     237    |     1.5    |     247    |     1.5    |     257    |     1.5    |     267    |     1.5    |     367    |     1.5    |
+|  |     228    |     1.5    |     238    |     1.5    |     248    |     1.5    |     258    |     1.5    |     268    |     1.5    |     368    |     1.5    |
+|  |     229    |     1.5    |     239    |     1.5    |     249    |     1.5    |     259    |     1.5    |     269    |     1.5    |     369    |     1.5    |
+|  |     230    |     2.5    |     240    |     2.5    |     250    |     2.5    |     260    |     2.5    |     270    |     2.5    |     370    |     2.5    |
+|  |     231    |     2.5    |     241    |     2.5    |     251    |     2.5    |     261    |     2.5    |     271    |     2.5    |     371    |     2.5    |
+|  |     232    |     2.5    |     242    |     2.5    |     252    |     2.5    |     262    |     2.5    |     272    |     2.5    |     372    |     2.5    |
+|  |     233    |     3    |     243    |     3    |     253    |     3    |     263    |     3    |     273    |     3    |     373    |     3    |
+|  |     234    |     3    |     244    |     3    |     254    |     3    |     264    |     3    |     274    |     3    |     374    |     3    |
+|  |     235    |     3    |     245    |     3    |     255    |     3    |     265    |     3    |     275    |     3    |     375    |     3    |
+|  |     236    |     4.5    |     246    |     4.5    |     256    |     4.5    |     266    |     4.5    |     276    |     4.5    |     376    |     4.5    |
+|  |     237    |     4.5    |     247    |     4.5    |     257    |     4.5    |     267    |     4.5    |     277    |     4.5    |     377    |     4.5    |
+|  |     238    |     5    |     248    |     5    |     258    |     5    |     268    |     5    |     278    |     5    |     378    |     5    |
+|  |     239    |     5    |     249    |     5    |     259    |     5    |     269    |     5    |     279    |     5    |     379    |     5    |
+|  |     240    |     5.5    |     250    |     5.5    |     260    |     5.5    |     270    |     5.5    |     280    |     5.5    |     380    |     5.5    |
+|  |     241    |     5    |     251    |     5    |     261    |     5    |     271    |     5    |     281    |     5    |     381    |     5    |
+|  |     242    |     5    |     252    |     5    |     262    |     5    |     272    |     5    |     282    |     5    |     382    |     5    |
+|  |     243    |     4.5    |     253    |     4.5    |     263    |     4.5    |     273    |     4.5    |     283    |     4.5    |     383    |     4.5    |
+|  |     244    |     4.5    |     254    |     4.5    |     264    |     4.5    |     274    |     4.5    |     284    |     4.5    |     384    |     4.5    |
+|  |     245    |     3    |     255    |     3    |     265    |     3    |     275    |     3    |     285    |     3    |     385    |     3    |
+|  |     246    |     3    |     256    |     3    |     266    |     3    |     276    |     3    |     286    |     3    |     386    |     3    |
+|  |     247    |     3    |     257    |     3    |     267    |     3    |     277    |     3    |     287    |     3    |     387    |     3    |
+|  |     248    |     2.5    |     258    |     2.5    |     268    |     2.5    |     278    |     2.5    |     288    |     2.5    |     388    |     2.5    |
+|  |     249    |     2.5    |     259    |     2.5    |     269    |     2.5    |     279    |     2.5    |     289    |     2.5    |     389    |     2.5    |
+|  |     250    |     2.5    |     260    |     2.5    |     270    |     2.5    |     280    |     2.5    |     290    |     2.5    |     390    |     2.5    |
+|  |     251    |     1.5    |     261    |     1.5    |     271    |     1.5    |     281    |     1.5    |     291    |     1.5    |     391    |     1.5    |
+|  |     252    |     1.5    |     262    |     1.5    |     272    |     1.5    |     282    |     1.5    |     292    |     1.5    |     392    |     1.5    |
+|  |     253    |     1.5    |     263    |     1.5    |     273    |     1.5    |     283    |     1.5    |     293    |     1.5    |     393    |     1.5    |
+|  |     254    |     1.5    |     264    |     1.5    |     274    |     1.5    |     284    |     1.5    |     294    |     1.5    |     394    |     1.5    |
+|  |     255    |     1.5    |     265    |     1.5    |     275    |     1.5    |     285    |     1.5    |     295    |     1.5    |     395    |     1.5    |
+|  |     256    |     1    |     266    |     1    |     276    |     1    |     286    |     1    |     296    |     1    |     396    |     1    |
+|  |     257    |     1    |     267    |     1    |     277    |     1    |     287    |     1    |     297    |     1    |     397    |     1    |
+|  |     258    |     1    |     268    |     1    |     278    |     1    |     288    |     1    |     298    |     1    |     398    |     1    |
+|  |     259    |     1    |     269    |     1    |     279    |     1    |     289    |     1    |     299    |     1    |     399    |     1    |
+|  |     260    |     0.5    |     270    |     0.5    |     280    |     0.5    |     290    |     0.5    |     300    |     0.5    |     400    |     0.5    |
+|     Total    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |
+
+<ins>**%HP**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     1    |     33.00    |     1    |     25.00    |     1    |     25.00    |     2    |     25.00    |     3    |     33.00    |     4    |     30.00    |
+|  |     2    |     34.00    |     2    |     25.00    |     2    |     25.00    |     3    |     25.00    |     4    |     34.00    |     5    |     30.00    |
+|  |     3    |     33.00    |     3    |     25.00    |     3    |     25.00    |     4    |     25.00    |     5    |     33.00    |     6    |     30.00    |
+|  |          |          |     4    |     25.00    |     4    |     25.00    |     5    |     25.00    |          |          |     7    |     10.00    |
+|     Total    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |
 
 
 
+<ins>**Def (Physical resistant)**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     20    |     0.5    |     22    |     0.5    |     24    |     0.5    |     26    |     0.5    |     28    |     0.5    |     32    |     0.5    |
+|  |     21    |     0.5    |     23    |     0.5    |     25    |     0.5    |     27    |     0.5    |     29    |     0.5    |     33    |     0.5    |
+|  |     22    |     4    |     24    |     4    |     26    |     4    |     28    |     4    |     30    |     4    |     34    |     4    |
+|  |     23    |     4    |     25    |     4    |     27    |     4    |     29    |     4    |     31    |     4    |     35    |     4    |
+|  |     24    |     4    |     26    |     4    |     28    |     4    |     30    |     4    |     32    |     4    |     36    |     4    |
+|  |     25    |     7    |     27    |     7    |     29    |     7    |     31    |     7    |     33    |     7    |     37    |     7    |
+|  |     26    |     7.5    |     28    |     7.5    |     30    |     7.5    |     32    |     7.5    |     34    |     7.5    |     38    |     7.5    |
+|  |     27    |     7.5    |     29    |     7.5    |     31    |     7.5    |     33    |     7.5    |     35    |     7.5    |     39    |     7.5    |
+|  |     28    |     7.5    |     30    |     7.5    |     32    |     7.5    |     34    |     7.5    |     36    |     7.5    |     40    |     7.5    |
+|  |     29    |     8    |     31    |     8    |     33    |     8    |     35    |     8    |     37    |     8    |     41    |     8    |
+|  |     30    |     7.5    |     32    |     7.5    |     34    |     7.5    |     36    |     7.5    |     38    |     7.5    |     42    |     7.5    |
+|  |     31    |     7.5    |     33    |     7.5    |     35    |     7.5    |     37    |     7.5    |     39    |     7.5    |     43    |     7.5    |
+|  |     32    |     7.5    |     34    |     7.5    |     36    |     7.5    |     38    |     7.5    |     40    |     7.5    |     44    |     7.5    |
+|  |     33    |     7    |     35    |     7    |     37    |     7    |     39    |     7    |     41    |     7    |     45    |     7    |
+|  |     34    |     7    |     36    |     7    |     38    |     7    |     40    |     7    |     42    |     7    |     46    |     7    |
+|  |     35    |     4    |     37    |     4    |     39    |     4    |     41    |     4    |     43    |     4    |     47    |     4    |
+|  |     36    |     4    |     38    |     4    |     40    |     4    |     42    |     4    |     44    |     4    |     48    |     4    |
+|  |     37    |     4    |     39    |     4    |     41    |     4    |     43    |     4    |     45    |     4    |     49    |     4    |
+|  |     38    |     0.5    |     40    |     0.5    |     42    |     0.5    |     44    |     0.5    |     46    |     0.5    |     50    |     0.5    |
+|  |     39    |     0.5    |     41    |     0.5    |     43    |     0.5    |     45    |     0.5    |     47    |     0.5    |     51    |     0.5    |
+|     Total    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |
+
+
+<ins>**Def (Magic resistant)**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     20    |     0.5    |     22    |     0.5    |     24    |     0.5    |     26    |     0.5    |     28    |     0.5    |     32    |     0.5    |
+|  |     21    |     0.5    |     23    |     0.5    |     25    |     0.5    |     27    |     0.5    |     29    |     0.5    |     33    |     0.5    |
+|  |     22    |     4    |     24    |     4    |     26    |     4    |     28    |     4    |     30    |     4    |     34    |     4    |
+|  |     23    |     4    |     25    |     4    |     27    |     4    |     29    |     4    |     31    |     4    |     35    |     4    |
+|  |     24    |     4    |     26    |     4    |     28    |     4    |     30    |     4    |     32    |     4    |     36    |     4    |
+|  |     25    |     7    |     27    |     7    |     29    |     7    |     31    |     7    |     33    |     7    |     37    |     7    |
+|  |     26    |     7.5    |     28    |     7.5    |     30    |     7.5    |     32    |     7.5    |     34    |     7.5    |     38    |     7.5    |
+|  |     27    |     7.5    |     29    |     7.5    |     31    |     7.5    |     33    |     7.5    |     35    |     7.5    |     39    |     7.5    |
+|  |     28    |     7.5    |     30    |     7.5    |     32    |     7.5    |     34    |     7.5    |     36    |     7.5    |     40    |     7.5    |
+|  |     29    |     8    |     31    |     8    |     33    |     8    |     35    |     8    |     37    |     8    |     41    |     8    |
+|  |     30    |     7.5    |     32    |     7.5    |     34    |     7.5    |     36    |     7.5    |     38    |     7.5    |     42    |     7.5    |
+|  |     31    |     7.5    |     33    |     7.5    |     35    |     7.5    |     37    |     7.5    |     39    |     7.5    |     43    |     7.5    |
+|  |     32    |     7.5    |     34    |     7.5    |     36    |     7.5    |     38    |     7.5    |     40    |     7.5    |     44    |     7.5    |
+|  |     33    |     7    |     35    |     7    |     37    |     7    |     39    |     7    |     41    |     7    |     45    |     7    |
+|  |     34    |     7    |     36    |     7    |     38    |     7    |     40    |     7    |     42    |     7    |     46    |     7    |
+|  |     35    |     4    |     37    |     4    |     39    |     4    |     41    |     4    |     43    |     4    |     47    |     4    |
+|  |     36    |     4    |     38    |     4    |     40    |     4    |     42    |     4    |     44    |     4    |     48    |     4    |
+|  |     37    |     4    |     39    |     4    |     41    |     4    |     43    |     4    |     45    |     4    |     49    |     4    |
+|  |     38    |     0.5    |     40    |     0.5    |     42    |     0.5    |     44    |     0.5    |     46    |     0.5    |     50    |     0.5    |
+|  |     39    |     0.5    |     41    |     0.5    |     43    |     0.5    |     45    |     0.5    |     47    |     0.5    |     51    |     0.5    |
+|     Total    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |
+
+<ins>**%Def (Physical resistant)**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     1    |     33.00    |     1    |     25.00    |     1    |     25.00    |     2    |     25.00    |     3    |     33.00    |     4    |     30.00    |
+|  |     2    |     34.00    |     2    |     25.00    |     2    |     25.00    |     3    |     25.00    |     4    |     34.00    |     5    |     30.00    |
+|  |     3    |     33.00    |     3    |     25.00    |     3    |     25.00    |     4    |     25.00    |     5    |     33.00    |     6    |     30.00    |
+|  |          |          |     4    |     25.00    |     4    |     25.00    |     5    |     25.00    |          |          |     7    |     10.00    |
+|     Total    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |
+
+
+<ins>**%Def (Magic resistant)**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     1    |     33.00    |     1    |     25.00    |     1    |     25.00    |     2    |     25.00    |     3    |     33.00    |     4    |     30.00    |
+|  |     2    |     34.00    |     2    |     25.00    |     2    |     25.00    |     3    |     25.00    |     4    |     34.00    |     5    |     30.00    |
+|  |     3    |     33.00    |     3    |     25.00    |     3    |     25.00    |     4    |     25.00    |     5    |     33.00    |     6    |     30.00    |
+|  |          |          |     4    |     25.00    |     4    |     25.00    |     5    |     25.00    |          |          |     7    |     10.00    |
+|     Total    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |
+
+<ins>**%Effect resistant**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     1    |     33.00    |     1    |     25.00    |     1    |     25.00    |     2    |     25.00    |     3    |     33.00    |     4    |     30.00    |
+|  |     2    |     34.00    |     2    |     25.00    |     2    |     25.00    |     3    |     25.00    |     4    |     34.00    |     5    |     30.00    |
+|  |     3    |     33.00    |     3    |     25.00    |     3    |     25.00    |     4    |     25.00    |     5    |     33.00    |     6    |     30.00    |
+|  |          |          |     4    |     25.00    |     4    |     25.00    |     5    |     25.00    |          |          |     7    |     10.00    |
+|     Total    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |
+
+<ins>**%Effectiveness**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     1    |     33.00    |     1    |     25.00    |     1    |     25.00    |     2    |     25.00    |     3    |     33.00    |     4    |     30.00    |
+|  |     2    |     34.00    |     2    |     25.00    |     2    |     25.00    |     3    |     25.00    |     4    |     34.00    |     5    |     30.00    |
+|  |     3    |     33.00    |     3    |     25.00    |     3    |     25.00    |     4    |     25.00    |     5    |     33.00    |     6    |     30.00    |
+|  |          |          |     4    |     25.00    |     4    |     25.00    |     5    |     25.00    |          |          |     7    |     10.00    |
+|     Total    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |
+
+<ins>**%Crit**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     1    |     33.00    |     1    |     25.00    |     2    |     25.00    |     2    |     25.00    |     3    |     33.00    |     5    |     30.00    |
+|  |     2    |     34.00    |     2    |     25.00    |     3    |     25.00    |     3    |     25.00    |     4    |     34.00    |     6    |     30.00    |
+|  |     3    |     33.00    |     3    |     25.00    |     4    |     25.00    |     4    |     25.00    |     5    |     33.00    |     7    |     30.00    |
+|  |          |          |     4    |     25.00    |     5    |     25.00    |     5    |     25.00    |          |          |     8    |     10.00    |
+|     Total    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |
+
+<ins>**%CDmg**</ins>
+|     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|          |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |     Increase amount    |     Prob. (%)    |
+|     Prob.    |     2    |     33.00    |     2    |     25.00    |     3    |     25.00    |     4    |     25.00    |     5    |     33.00    |     6    |     30.00    |
+|  |     3    |     34.00    |     3    |     25.00    |     4    |     25.00    |     5    |     25.00    |     6    |     34.00    |     7    |     30.00    |
+|  |     4    |     33.00    |     4    |     25.00    |     5    |     25.00    |     6    |     25.00    |     7    |     33.00    |     8    |     30.00    |
+|  |          |          |     5    |     25.00    |     6    |     25.00    |     7    |     25.00    |          |          |     9    |     10.00    |
+|     Total    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |     -    |     100.00    |
+
+## Material
+There will be 4 common types of materials and 1 rare material:
+- Wood (Common)
+- Stone (Common)
+- Iron (Common)
+- Mixed alloy (Common)
+- Hunt material (Rare)
 
 
 
 # Armor Info
-## Wear And Tear System
+Armor only includes the item that the MC wears. All the equipment will have stats and effects that will affect the gameplay.
+
+## Armor overview
+&nbsp;&nbsp;&nbsp;&nbsp; There will be 6 slots for the MC to equip armor. Each piece will have a main stat and 1-4 sub-stats, depending on the rarity. The sub-stats and main stats cannot be the same for all the pieces. 
+|          |     Gloves    |     Helmet    |     Chestplate    |     Boots    |     Ring    |     Dog Tag    |
+|---|---|---|---|---|---|---|
+|     Main stat    |     Atk    |     Def (Physical res)          |     HP    |     Atk    |     Atk    |     Atk    |
+|  |  | Def (Magic res) |  |     %Atk    |     %Atk    |     %Atk    |
+|  |  |  |  |     HP    |     HP    |     HP    |
+|  |  |  |  |     %HP    |     %HP    |     %HP    |
+|  |  |  |  |     Def (Physical res)    |     Def (Physical res)    |     Def (Physical res)    |
+|  |  |  |  |     Def (Magic res)    |     Def (Magic res)    |     Def (Magic res)    |
+|  |  |  |  |     %Def (Physical def)    |     %Def (Physical def)    |     %Def (Physical def)    |
+|  |  |  |  |     %Def (Magic def)    |     %Def (Magic def)    |     %Def (Magic def)    |
+|  |  |  |  |     %Eff Res    |     %Eff Res    |     %Eff Res    |
+|  |  |  |  |     %Effectiveness    |     %Effectiveness    |     %Effectiveness    |
+|  |  |  |  |  |  |     %Crit    |
+|  |  |  |  |  |  |     %CDmg    |
+| Sub stat    | %Atk    | Atk    | Atk    |    Every other Stats except the Main stat    | Every other Stats except the Main stat | Every other Stats except the Main stat |
+|  |     HP    |     %Atk    |     %Atk    |  |  |  |
+|  |     %HP    |     HP    |     %HP    |  |  |  |
+|  |     %Eff Res    |     %HP    |     Def (Physical res)    |  |  |  |
+|  |     %Effect    |     %Def (Physical def)    |     Def (Magic res)    |  |  |  |
+|  |     %Crit    |     %Def (Magic def)    |     %Def (Physical def)    |  |  |  |
+|  |     %CDmg    |     % Eff Res    |     %Def (Magic def)    |  |  |  |
+|  |          |     % Effect    |     %Eff Res    |  |  |  |
+|  |          |     %Crit    |     %Effect    |  |  |  |
+|  |          |     %CDmg    |     %Crit    |  |  |  |
+|  |          |          |     %CDmg    |  |  |  |
+
+
+## Armor Base Stat
+&nbsp;&nbsp;&nbsp;&nbsp; Equipment’s base stat is heavily dependent on the rarity. The lower the rarity, the lower the base stat. The [enhancement](#enhancements) increases proportionally.
+|     Type    |     Gloves    |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|     Stat    |     Attack    |  |  |  |  |  |
+|     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
+|     Base Stat    |     25    |     25    |     50    |     50    |     75    |     100    |
+
+|     Type    |     Helmet    |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|     Stat    |     Def    |  |  |  |  |  |
+|     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
+|     Base Stat    |     25    |     50    |     50    |     75    |     75    |     100    |
+
+|     Type    |     Chestplate    |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|     Stat    |     HP    |  |  |  |  |  |
+|     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
+|     Base Stat    |     50    |     50    |     150    |     250    |     300    |     400    |
+
+|     Type    |     Boot    |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|     Stat    | Atk, % Atk, HP, % HP, Def (Physical res), Def (Magic   res), % Def (Physical def), % Def (Magic def), % Eff Res, % Effect    |  |  |  |  |  |
+|     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
+|     Base Stat(%)    |     6    |     7    |     7    |     8    |     9    |     10    |
+|     Base Stat(HP)    |     50    |     50    |     150    |     250    |     300    |     400    |
+|     Base   Stat(Def)    |     25    |     50    |     50    |     75    |     75    |     100    |
+|     Base   Stat(Atk)    |     50    |     50    |     75    |     75    |     100    |     200    |
+
+|     Type    |     Ring    |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|     Stat    | Atk, % Atk, HP, % HP, Def (Physical res), Def (Magic   res), % Def (Physical def), % Def (Magic def), % Eff Res, % Effect    |  |  |  |  |  |
+|     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
+|     Base Stat(%)    |     6    |     7    |     7    |     8    |     9    |     10    |
+|     Base Stat(HP)    |     50    |     50    |     150    |     250    |     300    |     400    |
+|     Base   Stat(Def)    |     25    |     50    |     50    |     75    |     75    |     100    |
+|     Base   Stat(Atk)    |     50    |     50    |     75    |     75    |     100    |     200    |
+
+|     Type    |     Dog tags    |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|     Stat    |     Atk, % Atk, HP, % HP, Def, % Def, % Eff Res, % Effect, %   Crit, % CDmg    |  |  |  |  |  |
+|     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
+|     Base Stat(%)    |     6    |     6    |     6    |     7    |     7    |     8    |
+|     Base Stat(HP)    |     50    |     50    |     150    |     250    |     300    |     400    |
+|     Base   Stat(Def)    |     25    |     50    |     50    |     75    |     75    |     100    |
+|     Base   Stat(Atk)    |     50    |     50    |     75    |     75    |     100    |     200    |
+
+## Substats Rolling Range
+&nbsp;&nbsp;&nbsp;&nbsp; The equation to calculate the chances of rolling a substat ‘x’ is [above](#substats-rolling-range-calculation).
+<ins>**Possible Substats according to armor type**</ins>
+|     Equipment    |     Gloves    |     Helmet    |     Chestplate    |     Boot    |     Ring    |     Dog Tag    |
+|---|---|---|---|---|---|---|
+|     Substats    |     %Atk    |     Atk    |     Atk    |     Atk    |     Atk    |     Atk    |
+|  |     HP    |     %Atk    |     %Atk    |     %Atk    |     %Atk    |     %Atk    |
+|  |     %HP    |     HP    |     %HP    |     HP    |     HP    |     HP    |
+|  |     Def (Physical   res)    |     %HP    |     Def (Physical   res)    |     %HP    |     %HP    |     %HP    |
+|  |     Def (Magic   res)    |     %Def   (Physical def)    |     Def (Magic   res)    |     Def (Physical   res)    |     Def (Physical   res)    |     Def (Physical   res)    |
+|  |     %Def   (Physical def)    |     %Def (Magic   def)    |     %Def   (Physical def)    |     Def (Magic   res)    |     Def (Magic   res)    |     Def (Magic   res)    |
+|  |     %Def (Magic   def)    |     %Eff Res    |     %Def (Magic   def)    |     %Def   (Physical def)    |     %Def   (Physical def)    |     %Def   (Physical def)    |
+|  |     %Eff Res    |     %Effectiveness    |     %Eff Res    |     %Def (Magic   def)    |     %Def (Magic   def)    |     %Def (Magic   def)    |
+|  |     %Effectiveness    |     %Crit    |     %Effectiveness    |     %Eff Res    |     %Eff Res    |     %Eff Res    |
+|  |     %Crit    |     %CDmg    |     %Crit    |     %Effectiveness    |     %Effectiveness    |     %Effectiveness    |
+|  |     %CDmg    |          |     %CDmg    |     %Crit    |     %Crit    |     %Crit    |
+|  |          |          |          |     %CDmg    |     %CDmg    |     %CDmg    |
+
+<ins>**Possible Substats according to equipment**</ins>
+|     # of substat    |     1 --> 2    |     2 --> 3    |     3 --> 4    |     4 --> 5    |
+|---|---|---|---|---|
+|     Gloves    |     11.11%    |     12.50%    |     14.29%    |     16.67%    |
+|     Helmet    |     12.50%    |     14.29%    |     16.67%    |     20.00%    |
+|     Chestplate    |     11.11%    |     12.50%    |     14.29%    |     16.67%    |
+|     Boots    |     10.00%    |     11.11%    |     12.50%    |     14.29%    |
+|     Ring    |     10.00%    |     11.11%    |     12.50%    |     14.29%    |
+|     Dog tag    |     10.00%    |     11.11%    |     12.50%    |     14.29%    |
+
+## Armor Wear and Tear System
+&nbsp;&nbsp;&nbsp;&nbsp; Armor has a wear and tear mechanic where when the durability of an equipment starts to reach a certain threshold, debuffs on the piece of equipment starts to occur. You can repair the damaged equipment using the appropriate hunting material. Wear and Tear system only applies to Gloves, Helmet, Chestplate, and Boots. When calculating the repair cost (gold) and repair cost (hut material), use **ceil()**.
+
+<ins>**Equipment Wear and Tear calculation**</ins>
+|     Type    |     Gloves, Helmet, Chestplate, Boots    |  |  |  |
+|---|---|---|---|---|
+|     Wear    |     100% - 75%    |     74% - 50%    |     49% - 25%    |     24% - 0%    |
+|     Debuffs    |     -0% main stats    |     -5% main stats    |     -10% main stats    |     -20% main stats    |
+| | Repair cost (hunt material) |  | Repair cost (Gold) |  |
+| Rarity  | Blacksmith level 0 | Blacksmith level MAX | Blacksmith level 0 | Blacksmith level MAX |
+|     Surplus   (gray)    |     100% - 75%: 1     74% - 50%: 2     49% - 25%: 3     24% - 0%: 5    |     100% - 75%: 1     74% - 50%: 2     49% - 25%: 2     24% - 0%: 4    |     100% - 75%: 500     74% - 50%: 550     49% - 25%: 750     24% - 0%: 1,000    |     100% - 75%: 400     74% - 50%: 440     49% - 25%: 600     24% - 0%: 800    |
+|     Common   (green)    |     100% - 75%: 5     74% - 50%: 7     49% - 25%: 9     24% - 0%: 10    |     100% - 75%: 4     74% - 50%: 6     49% - 25%: 8     24% - 0%: 8    |     100% - 75%: 1,500     74% - 50%: 2,000     49% - 25%: 2,500     24% - 0%: 3,000    |     100% - 75%: 1,200     74% - 50%: 1,600     49% - 25%: 2,000     24% - 0%: 2,400    |
+|     Uncommon   (blue)    |     100% - 75%: 12     74% - 50%: 15     49% - 25%: 19     24% - 0%: 25    |     100% - 75%: 10     74% - 50%: 12     49% - 25%: 16     24% - 0%: 20    |     100% - 75%: 4,000      74% - 50%: 5,500     49% - 25%: 7,000     24% - 0%: 8,000    |     100% - 75%: 3,200     74% - 50%: 4,400     49% - 25%: 5,600     24% - 0%: 6,400    |
+|     Epic (purple)    |     100% - 75%: 22     74% - 50%: 28     49% - 25%: 36     24% - 0%: 45    |     100% - 75%: 18     74% - 50%: 23     49% - 25%: 29     24% - 0%: 36    |     100% - 75%: 6,000     74% - 50%: 8,000     49% - 25%: 10,000     24% - 0%: 12,000    |     100% - 75%: 4,800     74% - 50%: 6,400     49% - 25%: 8,000     24% - 0%: 9,600    |
+|     Legendary (gold)    |     100% - 75%: 27     74% - 50%: 33     49% - 25%: 43     24% - 0%: 55    |     100% - 75%: 22     74% - 50%: 27     49% - 25%: 35     24% - 0%: 44    |     100% - 75%: 9,000     74% - 50%: 12,000     49% - 25%: 15,000     24% - 0%: 18,000    |     100% - 75%: 7,200     74% - 50%: 9,600     49% - 25%: 12,000     24% - 0%: 14,400    |
+|     Mythic (red)    |     100% - 75%: 37     74% - 50%: 47     49% - 25%: 60     24% - 0%: 75    |     100% - 75%: 30     74% - 50%: 38     49% - 25%: 48     24% - 0%: 60    |     100% - 75%: 10,000     74% - 50%: 14,000     49% - 25%: 16,000     24% - 0%: 20,000    |     100% - 75%: 8,000     74% - 50%: 11,200     49% - 25%: 12,800     24% - 0%: 16,000    |
+
+## Armor Set Overview
+&nbsp;&nbsp;&nbsp;&nbsp; Armor set will give the MC some stats boost or other special effects. There will be a 2-piece set and 4-piece set. There will be roughly around 10 sets as of now.
+
+1. Attack Set (2-pieces)
+    * Increase Attack by 30%
+2. Defend Set (2-pieces)
+    * Increase Defend by 30%
+3. Health Set (2-pieces)
+    * Increase Health by 30%
+4. Nimble Set (4-pieces)
+    * Increase dodge chance by 30%.
+5. Reflection Set (4-pieces)
+    * Reflects 30% damage dealt back to the attacker.
+6. Magic Pen Set (2-pieces)
+    * Reduce target’s magic resist by 10% before dealing damage
+7. Armor Pen Set (2-pieces)
+    * Reduce target’s armor by 10% before dealing damage
+8. Energy Regen Set (4-pieces) (Do not implement yet)
+    * Give you a boost in energy regeneration for your ultimate
+9. Emergency Protection Set (4-pieces)
+    * Grant a shield based on your health and def stats when health falls below 50%. Grant continuous healing when health is below 20%. Both effects can be activated at the same time. Cooldown: 10 seconds
+10. Phantom set (4-pieces)
+    * Increase based dodge chance by 15%
+11. Striker set (2-pieces)
+    * Increase crit chance by 15%
+12. Demolition set (2-pieces)
+    * Increase crit damage by 30%
+
+## Crafting
+&nbsp;&nbsp;&nbsp;&nbsp; Gloves, Rings, Dog Tag will have different material requirements than Chestplate, Helmet, Boots
+
+|     Type    |     Gloves, Rings, Dog Tag    |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+|     |     Material required    |  |     Material refunded    |  |     Crafting cost (gold) per piece    |  |     Crafting time     (second)    |  |
+| Rarity |     Blacksmith level 0    |     Blacksmith level max    |     Blacksmith level 0    |     Blacksmith level max    |     Blacksmith level 0    |     Blacksmith level max    |     Blacksmith level 0    |     Blacksmith level max    |
+|     Surplus   (gray)    |     5    |     4    |     2    |     3    |     5,000    |     4,000    |     10    |     7.5    |
+|     Common   (green)    |     10    |     8    |     5    |     7    |     16,000    |     12,800    |     10    |     7.5    |
+|     Uncommon   (blue)    |     25    |     20    |     12    |     18    |     35,000    |     28,000    |     10    |     7.5    |
+|     Epic (purple)    |     45    |     36    |     22    |     33    |     45,000    |     36,000    |     10    |     7.5    |
+|     Legendary   (gold)    |     55    |     44    |     27    |     41    |     55,000    |     44,000    |     10    |     7.5    |
+|     Mythic (red)    |     75    |     60    |     37    |     56    |     70,000    |     56,000    |     10    |     7.5    |
+
+|     Type    |     Chestplate, Helmet, Boots    |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+|     |     Material required    |  |     Material refunded    |  |     Crafting cost (gold) per piece    |  |     Crafting time     (second)    |  |
+| Rarity |     Blacksmith level 0    |     Blacksmith level max    |     Blacksmith level 0    |     Blacksmith level max    |     Blacksmith level 0    |     Blacksmith level max    |     Blacksmith level 0    |     Blacksmith level max    |
+|     Surplus   (gray)    |     10    |     8    |     5    |     7    |     7,000    |     5,600    |     15    |     11.25    |
+|     Common   (green)    |     15    |     12    |     7    |     11    |     18,000    |     14,400    |     15    |     11.25    |
+|     Uncommon   (blue)    |     30    |     24    |     15    |     22    |     37,000    |     29,600    |     15    |     11.25    |
+|     Epic (purple)    |     50    |     40    |     25    |     37    |     47,000    |     37,600    |     15    |     11.25    |
+|     Legendary   (gold)    |     60    |     48    |     30    |     45    |     57,000    |     45,600    |     15    |     11.25    |
+|     Mythic (red)    |     85    |     68    |     42    |     63    |     77,000    |     61,600    |     15    |     11.25    |
+
+
+
 
 # Weapon Info
 
