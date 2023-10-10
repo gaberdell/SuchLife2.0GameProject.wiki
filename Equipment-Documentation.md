@@ -498,11 +498,13 @@ Armor only includes the item that the MC wears. All the equipment will have stat
    * Reinforce: Overflow repair will be converted into this bar. Boost weapon’s damage when this bar has a value that is bigger than 0
 * Ranged:
    * Attack: base Attack
+   * Attack moves speed: Time (second) it takes to fully complete an attack move.
    * Firing rate: RPM (Rounds per minute)
    * Durability: usage time before breaking or become unusable
    * Pierce: number of entities the projectile can go through
    * Reload speed: time it takes to replace the current “mag” with a new one
    * Capacity: amount of projectile you can shoot before having to go through reload animation
+   * Reinforce: Overflow repair will be converted into this bar. Boost weapon’s damage when this bar has a value that is bigger than 0
 * Hybrid:
    * Attack: base Attack
    * Firing rate: RPM (Rounds per minute).
@@ -510,7 +512,8 @@ Armor only includes the item that the MC wears. All the equipment will have stat
    * Durability: usage time before breaking or become unusable
    * Pierce: number of entities the projectile can go through
    * Capacity: amount of projectile you can shoot before having to go through reload animation
-
+   * Reinforce: Overflow repair will be converted into this bar. Boost weapon’s damage when this bar has a value that is bigger than 0
+   * Reload speed: time it takes to replace the current “mag” with a new one
 ## Weapon rarity
 &nbsp;&nbsp;&nbsp;&nbsp; Weapon will have a base attack stat and the rarity will add in additional attack stat to the base stat. The [enhancement multiplier](#enhancements) will only apply to the base attack stat. For example, a weapon with a base stat (Melee) stat of 25 with an enhancement of +20 with a legendary rarity will have the total attack of: (25*8) + 100 = 300 attack. For hybrid weapon, you just calculate the total attack of melee and ranged separately and do not add them together.
 
@@ -521,13 +524,18 @@ Armor only includes the item that the MC wears. All the equipment will have stat
 |     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
 |     Base Stat   (Melee)    |     +50    |     +50    |     +75    |     +75    |     +100    |     +200    |
 
-|     Type    |     Melee     |  |  |  |  |  |
+|     Type    |     Hybrid     |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 |     Stat    |     Attack    |  |  |  |  |  |
 |     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
 |     Base Stat   (Melee)    |     +50    |     +50    |     +75    |     +75    |     +100    |     +200    |
+|     Base Stat (Ranged)    |     +25    |     +25    |     +50    |     +50    |     +75    |     +100    |
 
-|     Type    |     Melee     |  |  |  |  |  | |---|---|---|---|---|---|---| |     Stat    |     Attack    |  |  |  |  |  | |     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    | |     Base Stat   (Melee)    |     +50    |     +50    |     +75    |     +75    |     +100    |     +200    |
+|     Type    |     Ranged     |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|     Stat    |     Attack    |  |  |  |  |  |
+|     Rarity    |     Surplus    |     Common    |     Uncommon    |     Epic    |     Legendary    |     Mythic    |
+|     Base Stat (Ranged)    |     +25    |     +25    |     +50    |     +50    |     +75    |     +100    |
 
 ## Wear and Tear System
 &nbsp;&nbsp;&nbsp;&nbsp; Weapons have a slightly different wear and tear system than that of armor. You don’t need to spend material to repair, but instead, you would either sharpen your bladed weapon or reinforce your blunt weapon using their respective kit. As durability decreases until a certain threshold, debuffs start to occur. You can use repair kit indefinitely, but it takes time to repair, and you can only move around with 20% of your walking speed. If you have 100% durability, you can still use the repair kit, but it will fill up the ‘reinforce’ bar instead. When the enhance bar reaches a certain threshold, buffs will start to occur. Every time a player hits an entity, durability decreases by 0.5%.
@@ -558,6 +566,197 @@ Armor only includes the item that the MC wears. All the equipment will have stat
 |     # of rune slots    |     0    |     1    |     2    |     3    |     4    |     5    |
 
 <ins>**Weapon enhancement**</ins>
+|     Grade    |     +4    |     +8    |     +12    |     +16    |     +20    |
+|---|---|---|---|---|---|
+|     Surplus    |          |          |          |          |          |
+|     Common    |          |          |     Rune Slot   unlocked    |          |          |
+|     Uncommon    |     Rune Slot   unlocked    |          |     Rune Slot   unlocked    |          |     Rune Slot   unlocked    |
+|     Epic    |          |     Rune Slot   unlocked    |     Rune Slot   unlocked    |     Rune Slot   unlocked    |          |
+|     Legendary    |     Rune Slot   unlocked    |     Rune Slot   unlocked    |          |     Rune Slot   unlocked    |     Rune Slot   unlocked    |
+|     Mythic    |     Rune Slot   unlocked    |     Rune Slot   unlocked    |     Rune Slot   unlocked    |     Rune Slot   unlocked    |     Rune Slot   unlocked    |
+
+## Melee Weapon Archetypes
+&nbsp;&nbsp;&nbsp;&nbsp; Each melee weapon falls under an archetype. There will be 3 types of attack: Jab, Swing, and Charged (which is equivalent to a light attack, medium attack and a charged attack). A charged attack reduces your movement speed by 90% for the duration of the charging. Once your battle-fury meter is full, you can activate it to do a special move. Special move’s damage can be enhanced by doing a charged attack before activate battle-fury.
+
+Explain
+1. $<<$: significantly less than
+2. $>>$: significantly greater than
+3. Generally: 
+   * Jab speed (light) ≤ Jab speed (medium) ≤ Jab speed (heavy). 
+   * Swing speed (light) < Swing speed (medium) << Swing speed (heavy)
+
+
+Archetype
+* Light
+   * Durability: 125
+   * Attack move speed:
+      * Jab: 0.2s per jab
+         * Jab delay: 0.1s
+      * Swing: 0.4s per swing
+         * Swing delay: 0.2s
+      * Charged
+         * Charging: 
+            * Level 1: 1s
+            * Level 2: +2s
+            * Level 3: +2.5s
+         * Delay until the owner can charge the weapon again 1s.
+* Medium
+   * Durability: 150
+   * Attack move speed:
+      * Jab: 0.3s per jab
+         * Jab delay: 0.2s
+      * Swing: 0.5s per swing
+         * Swing delay: 0.3s
+      * Charged
+         * Charging: 
+            * Level 1: 1.5s
+            * Level 2: +2s
+            * Level 3: +3s
+         * Delay until the owner can charge the weapon again 1s.
+* Heavy
+   * Durability: 200
+   * Attack move speed:
+      * Jab: 0.5s per jab
+         * Jab delay: 0.2s
+      * Swing: 0.7s per swing
+         * Swing delay: 0.3s
+      * Charged
+         * Charging: 
+            * Level 1: 2s
+            * Level 2: +2.5s
+            * Level 3: +3.5s
+         * Delay until the owner can charge the weapon again 1s.
+
+## Weapon List 
+&nbsp;&nbsp;&nbsp;&nbsp; Note: Deal damage here is just your “applied damage” calculation, which means that the true damage part is the additional damage after you finish calculating the “applied damage”. Anything with dealing damage per second or ${ {1} \over 2}$ second is just “applied damage” + true damage per 1 or ${ {1} \over 2}$ second. For multi-step ult. When the caster cast an ultimate, an animation will play, and the caster will be invincible for the duration of that animation.
+
+* Melee
+   * Spear
+      * Attack: 100
+      * Archetype: Light
+      * Reinforce: 100
+      * Special Move: Lunge forward in a straight line at the selected direction and deal damage ((applied damage*1.5) + 1-2-4% of the enemy’s max health as true damage) to every enemy on the path
+   * Guandao
+      * Attack: 150
+      * Archetype: Medium
+      * Reinforce: 100
+      * Special Move: Smash the Guandao onto the ground and deal damage ((applied damage*1.5) + 1-1.5-2% of the enemy’s max health as true damage) in an elongated rectangle in the selected direction and stun them for 2s.
+   * Lances
+      * Attack: 150
+      * Archetype: Medium
+      * Reinforce: 100
+      * Special Move: Charges forward (can adjust direction) for 5s and pinned any enemy in front of the lance. The pinned enemy will be stuck on the lance and take damage ((applied damage*2) + 0.5-1-1.5% of the enemy’s max health as true damage per ½ second) for the duration that they got pinned.
+   * Halberd
+      * Attack: 200
+      * Archetype: Light 
+      * Reinforce: 100
+      * Special Move (Multi-step ult): Lunge forward in a straight line at the selected direction and deal damage ((applied damage*1.5) + 1-1.5-2% of the enemy’s max health as true damage) to all the enemy in the path. At the end of the path, do a 180-degree swing in the selected direction and deal damage ((applied damage*1.5) + 0.5-1-1.5% of the enemy’s max health as true damage) to all the enemy in that direction.
+   * Scythe
+      * Attack: 75
+      * Archetype: Light
+      * Reinforce: 100
+      * Special Move: Throw the Scythe in a selected direction and damage ((applied damage*1) + 0.5-1.5-2% of the enemy’s max health as true damage per ½ second) anyone in its path. As the scythe travels it slightly knocks the enemy back and stuns them for 0.1s. Once the scythe travels for more than 3 seconds, it will return to the owner, also damaging anyone in its path, slightly knocks the enemy back and stuns them for 0.1s.
+   * Claw
+      * Attack: 75
+      * Archetype: Light
+      * Reinforce: 100
+      * Special Move: Become invisible for 3s, gain 30% additional movement speed and deal damage((applied damage*1.5) 3.5-4-5% of the enemy’s health as true damage) to the attacked opponent. 
+    * Dual Swords
+      * Attack: 125
+      * Archetype: Medium
+      * Reinforce: 100
+      * Special Move: Spin around like a tornado for 3s, damaging ((applied damage*1) + 1.0-1.5-2% of the enemy’s max health as true damage per ½ second) everything surrounding it, and slightly knock the enemy back. You can control the path.
+   * Sword
+      * Attack: 125
+      * Archetype: Medium
+      * Reinforce: 100
+      * Special Move: Cause the next attack to stun the enemy (boss excluded) for 2s, and deal (applied damage*1.5) + 2.5-3-4% of the enemy’s health as true damage.
+   * Dual Katana
+      * Attack: 100
+      * Archetype: Light
+      * Reinforce: 100
+      * Special Move: Dash forward in a straight line, deal damage ((applied damage*.75) + 0.5% of the enemy’s max health as true damage), group up every enemy in its path and inflict an omen mark on everyone for 5s. You can increase the number of omen marks by dealing damage to the enemy. After 5 seconds, the omen mark will detonate, dealing damage (0.5% of the enemy’s max health as true damage per stack)
+   * Katana
+      * Attack: 100
+      * Archetype: Light
+      * Reinforce: 100
+      * Special Move: Freeze time surround you and select a target in range. If there aren’t any, then the battle-fury meter will be restored. After selecting a target, teleport to that target and deal damage ((applied damage*1.5) + 5% of the enemy’s max health as true damage) and inflict armor break for 10s.
+   * Odachi
+      * Attack: 175
+      * Archetype: Heavy
+      * Reinforce: 100
+      * Special Move (Multi-step ult): Jump into the sky and select a place to slam yourself down and then the sword down to the ground. The initial impact will stun the enemy in a circular area and select the direction that you want to slam the sword down. The area of effect would be in the shape of an elongated rectangle (length of the rectangle would be bigger than the radius of the circular stun area). Any enemy that is not stun will be dealt damage ((applied damage*1) + 5% of the enemy’s max health as true damage) and any enemy that is stun will be dealt damage ((applied damage*2) + 7% of the enemy’s max health as true damage) and inflicted with armor break for 8 seconds. There would be a total of 5s for you to complete the action. If the timer expire, the game will select the location of your cursor as a place to land and a random direction as the sword slam position.
+   * Flail
+      * Attack: 200
+      * Archetype: Heavy
+      * Reinforce: 100
+      * Special Move: Spin around like a tornado for 3s, damaging ((applied damage*1) + 1.0-1.5-2% of the enemy’s max health as true damage per ½ second) everything surrounding it, and slightly knock the enemy back. You can control the path. Inflict [bleed](https://github.com/LordChunky/RCOSLife2.0GameProject/wiki/Equipment-Documentation/Gameplay%20Mechanics.docx) effect upon impact.
+   * War Hammer
+      * Attack: 250
+      * Archetype: Heavy
+      * Reinforce: 100
+      * Special Move: Slam the hammer onto the ground and stuns everything in a Cone shape for 5-7-10s and inflicts armor break for 15s.
+   * Pavise shield
+      * Attack: 50 + 2% of player’s max health
+*Archetype: Heavy
+*Reinforce: 100
+*Special Move: Enlarge the shield in a selected direction and provoke entities around it for 10s. During this duration, the player is locked in a selected direction. Absorb 20% of damage taken as stored energy. When the energy reaches a certain threshold, provides buffs to the wielder. Once the timer reaches 0, the buffs will be granted to the wearer base upon the current energy level.
+*1% --> 24%: empowered wielder’s next attack to deal 1-2-4% of wielder max health as true damage.
+*25% --> 50%: heal wielder for 10% of the damage absorbs and empowered wielder’s next attack to deal 2-4-8% of wielder max health as true damage.
+*51% --> 75%: heal wielder for 15% of their max health and empowered wielder’s next attack to deal 4-8-16% of wielder max health as true damage.
+*76% --> 100%: heal wielder for 25% of their max health and empowered wielder’s next attack to deal 8-16-32% of wielder max health as true damage.
+*Double-bladed Battle Axe
+*Attack: 250
+*Archetype: Heavy
+*Reinforce: 100
+*Special Move: Sacrifice 20-25-30% of your current health and gain 5-10-15% attack speed for 10s and 10-15-30% of damage (2% of the enemy’s max health as true damage per attack) dealt will be turn into health. If the current wearer’s health is less than the sacrifice threshold, the health value will automatically become 1.
+*Rapier (Please discuss this with Your leader before you implement this weapon)
+*Attack: 150
+*Archetype: Medium
+*Reinforce: 100
+*Special Move: Adopt a [counter stance](https://github.com/LordChunky/RCOSLife2.0GameProject/wiki/Equipment-Documentation/Gameplay%20Mechanics.docx) for and reflects 25-30-40% of the total incoming damage as true damage back to attacker and heal 5-10-15% of reflected damage as health. 
+*Ranged (Note: Any modern firearm will be hit-scan and have a different name to their real-life counterpart, but the design will still me like that specific modern firearm)
+*Auto pistol crossbow (Please discuss this with your leader before you implement this weapon)
+*Attack: 25
+*Firing rate: 150 RPM
+*Durability: 150
+*Pierce: 
+*Regular entities: 0
+*Boss entities: 0
+*Capacity: 20 arrows per mag
+*Reload Speed: 1.5s
+*Special Move: Marked the enemy with a [hunted](https://github.com/LordChunky/RCOSLife2.0GameProject/wiki/Equipment-Documentation/Gameplay%20Mechanics.docx) mark for 5s. Any projectile fire from the caster and hit the enemy with the Hunted mark will be dealt damage (applied damage + 0.5-0.75-1% of the enemy’s max health as true damage)
+*Dual crossbow: an auto crossbow with a mag from the top and a mag below. It is basically 2 crossbow slaps together, and one of the crossbows is upside down.
+*Attack: 50
+*Firing rate: 300 RPM
+*Durability: 200
+*Pierce: 
+*Regular entities: 0
+*Boss entities: 0
+*Capacity: 40 arrows per 2 mags
+*Reload Speed: 2.5s
+*Special Move: Fire a barrage of arrows into the air and the arrow landed in a large rectangular area but in a wave style of pattern (landed from t8he front to the back). Any enemy hit will be dealt damage ((applied damage*0.5) + 0.5-1-2% of the enemy’s max health as true damage and inflict them with “Armor break” for 10s.
+*Multi-Muskets
+*Attack: 75
+*Firing rate: ??? RPM
+*Durability: 150
+*Pierce: 
+*Regular entities: 0
+*Boss entities: 0
+*Capacity: 4 round (because you have 4 muskets on you)
+*Reload Speed: 3 seconds per musket.
+*Special Move: Summon a ship that crashes into the selected location, deal damage ((applied damage*3) + 3-3.5-5% of the enemy’s max health as true damage) in a large circular area and stun everyone in the circle for 3-4-5s (depend on how close the enemy is relative to the center of the circle). There will be sub circle corresponding to the stun time.
+*Blunderbuss
+*Attack: 150
+*Firing rate: ??? RPM
+*Durability: 200
+*Pierce: 
+*Regular entities: 0
+*Boss entities: 0
+*Capacity: 1 shot
+*Reload Speed: 4s per shot
+*Special Move: Summon a pirate ship that fires into a large rectangle area in a wave pattern, deal damage ((applied damage*2) + 0.5-1-2% of the enemy’s max health as true damage) and inflict burn for 10 seconds and stuns for 2 seconds.
+
 
 
 # Tools Info
