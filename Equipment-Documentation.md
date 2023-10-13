@@ -763,7 +763,7 @@ Archetype
 # Tools Info
 &nbsp;&nbsp;&nbsp;&nbsp; Tools cannot deal damage and they only have durability meter and “efficiency rating” based on the material. The Durability meter measures the # of action performed before durability reaches 0 and “efficiency rating” will measure how long does it takes to complete a task with that tool. Once a tool reaches Iron, it can no longer break, but it will have efficiency debuffs when reaches certain durability thresholds.
 
-** Tools
+## Tools
 1. Axe
 2. Pickaxe
 3. Hoes
@@ -773,7 +773,7 @@ Archetype
 7. Fishing Rod
 8. Watering Bucket
 
-** Stat Chart
+## Stat Chart
 &nbsp;&nbsp;&nbsp;&nbsp; Durability (Dur.) = # of usage before durability reaches 0; Proficiency (Prof.) = Stamina cost per tool usage.
 
 |     Tool    |     Axe    |  |     Pickaxe    |  |     Hoes    |  |     Scythe    |  |     Sickle    |  |     Shovel    |  |     Fishing rod    |  |     Watering   bucket    |  |
@@ -787,7 +787,7 @@ Archetype
 |  |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |
 |  |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |
 
-** Durability Debuffs chart
+## Durability Debuffs chart
 &nbsp;&nbsp;&nbsp;&nbsp; As durability decrease, the stamina cost per tool usage increases. The increase will be added into the based Proficiency above.
 |     Durability   (%)    |     100 – 75    |     74 – 50    |     49 -25    |     24 – 0    |
 |---|---|---|---|---|
@@ -802,6 +802,7 @@ Archetype
 
 # Experimental Weapons
 &nbsp;&nbsp;&nbsp;&nbsp; DO  NOT IMPLEMENT THESE WEAPON NOW. This is for later in the development.
+* Ranged
    * Deagle (Hand Cannon)
       * Damage:
       * Firing rate: 270 RPM
@@ -812,105 +813,105 @@ Archetype
       * Capacity: 8+1
       * Reload Speed: 2s
       * Special Move: Gain a second Deagle on your off-hand, granted both Deagle with an armor-piercing round and infinite magazine capacity for 10s. Armor-piercing round can go through regular entities and boss, ricochet if it hits a wall or obstacles, and will “disappear” after 5 seconds.
-      * AK-47 (atl. name)
-            * Damage:
-            * Firing rate: 600 RPM
-            * Durability: 200
-            * Pierce: 
-                  * Regular entities: 1
-                  * Boss entities: 0
-            * Capacity: 30+1
-            * Reload Speed: 3.5s
-            * Special Move: Intoxicate yourself with a clear liquid. Gain a second copy of your weapon on the offhand, infinite capacity, increase fire rate by 50%, increase attack by 200%, but invert your control scheme for 10s.
-                  * Second option: Call in a barrage of artillery. Damage ((applied damage*2) + 2.5-3-5% of the enemy’s max health as true damage) enemy in multiple circular area. 
-      * CETME Ameli (alt. name)
-            * Damage:
-            * Firing rate: 900 RPM
-            * Durability: 200
-            * Pierce: 
-                  * Regular entities: 1
-                  * Boss entities: 0
-            * Capacity: 150+1 rounds
-            * Reload Speed: 5s
-            * Special Move: You turn yourself into a bunker for 15s. You gain infinite ammo, increase fire rate by 50%, and lay a minefield in a large rectangular area in front of you and reduce damage taken by 50%. You will be stationary and only be able to fire 180 degrees right in front of you.
-      * M2 Browning (alt. name)
-            * Damage:
-            * Firing rate: 550 RPM
-            * Durability: 200
-            * Pierce: 
-                  * Regular entities: 2
-                  * Boss entities: 0
-            * Capacity: 150+1 rounds
-            * Reload Speed: 8s
-            * Special Move: Spawn a fully functional M2 Bradley vehicle. This vehicle’s armament cannot crit and applied damage is subject to reduction due to the enemy’s armor. The vehicle will passively lose 167 health every second. When the health reaches 0, the vehicle will be destroyed.
-                  * Health: 50,000
-                  * Defense: 10,000
-                  * Main weapon: Chain Gun
-                        * Fire rate: 200 RPM
-                        * Base damage: 5,000
-                  * Secondary weapon: Anti-armor missile
-                        * Base damage: 10,000
-                        * Cooldown: 20s
-                        * Status effect inflicts armor break for 10s.
-      * Shovel-propelled grenade: Cause aoe damage (alt. name)
-            * Damage:
-            * Firing rate: 15 RPM
-            * Durability: 150
-            * Pierce: 
-                  * Regular entities: 0
-                  * Boss entities: 0
-            * Capacity: 1
-            * Reload Speed: 4s
-            * Special Move: Drop a Shovel-shaped nuke. Deal 20% of individual enemy’s max health as true damage. Inflicts Radiation for 10s
-      * Carl Gustaf recoilless rifle: cause smaller AOE damage than Shovel-propelled grenade (later)
-            * Damage:
-            * Firing rate: 8 RPM
-            * Durability: 200
-            * Pierce: 
-                  * Regular entities: 2
-                  * Boss entities: 0
-            * Capacity: 1
-            * Reload Speed: 7s
-            * Special Move: Call AC-130 for air support. The AC-130 will stay on the field for 20s and automatically target the enemy on the ground.
-            * 25mm GAU-12/U Equalizer
-                  *	
-            * 40 mm cannon
-                  *	
-            * 105 mm M102 howitzer
-	          *
-      * AA-12 (alt. name)
-            * Damage:
-            * Firing rate: 
-            * Durability: 
-            * Pierce: 
-            * Capacity: 
-            * Reload Speed:
-            * Special Move: Equip your AA-12 with a dragon’s breath round for 20s. Increase reload speed by 20% and fire rate by 50% but decrease damage by 50%. Inflicts burn for 5 seconds. Any hit from these rounds will reset the timer.
-      * Accuracy International Arctic Warfare (DRP-AVP) (later)
-            * Damage:
-            * Firing rate: 
-            * Durability: 
-            * Pierce: 
-            * Capacity: 
-            * Reload Speed:
-            * Special Move:
-      * Shoulder-mounted .50 BMG (later)
-           * Damage:
-            * Firing rate: 
-            * Durability: 
-            * Pierce: 
-            * Capacity: 
-            * Reload Speed:
-            * Special Move:
+   * AK-47 (atl. name)
+      * Damage:
+      * Firing rate: 600 RPM
+      * Durability: 200
+      * Pierce: 
+            * Regular entities: 1
+            * Boss entities: 0
+      * Capacity: 30+1
+      * Reload Speed: 3.5s
+      * Special Move: Intoxicate yourself with a clear liquid. Gain a second copy of your weapon on the offhand, infinite capacity, increase fire rate by 50%, increase attack by 200%, but invert your control scheme for 10s.
+            * Second option: Call in a barrage of artillery. Damage ((applied damage*2) + 2.5-3-5% of the enemy’s max health as true damage) enemy in multiple circular area. 
+   * CETME Ameli (alt. name)
+      * Damage:
+      * Firing rate: 900 RPM
+      * Durability: 200
+      * Pierce: 
+         * Regular entities: 1
+         * Boss entities: 0
+      * Capacity: 150+1 rounds
+      * Reload Speed: 5s
+      * Special Move: You turn yourself into a bunker for 15s. You gain infinite ammo, increase fire rate by 50%, and lay a minefield in a large rectangular area in front of you and reduce damage taken by 50%. You will be stationary and only be able to fire 180 degrees right in front of you.
+   * M2 Browning (alt. name)
+      * Damage:
+      * Firing rate: 550 RPM
+      * Durability: 200
+      * Pierce: 
+         * Regular entities: 2
+         * Boss entities: 0
+      * Capacity: 150+1 rounds
+      * Reload Speed: 8s
+      * Special Move: Spawn a fully functional M2 Bradley vehicle. This vehicle’s armament cannot crit and applied damage is subject to reduction due to the enemy’s armor. The vehicle will passively lose 167 health every second. When the health reaches 0, the vehicle will be destroyed.
+         * Health: 50,000
+         * Defense: 10,000
+         * Main weapon: Chain Gun
+            * Fire rate: 200 RPM
+            * Base damage: 5,000
+         * Secondary weapon: Anti-armor missile
+            * Base damage: 10,000
+            * Cooldown: 20s
+            * Status effect inflicts armor break for 10s.
+   * Shovel-propelled grenade: Cause aoe damage (alt. name)
+      * Damage:
+      * Firing rate: 15 RPM
+      * Durability: 150
+      * Pierce: 
+         * Regular entities: 0
+         * Boss entities: 0
+      * Capacity: 1
+      * Reload Speed: 4s
+      * Special Move: Drop a Shovel-shaped nuke. Deal 20% of individual enemy’s max health as true damage. Inflicts Radiation for 10s
+   * Carl Gustaf recoilless rifle: cause smaller AOE damage than Shovel-propelled grenade (later)
+      * Damage:
+      * Firing rate: 8 RPM
+      * Durability: 200
+      * Pierce: 
+         * Regular entities: 2
+         * Boss entities: 0
+      * Capacity: 1
+      * Reload Speed: 7s
+      * Special Move: Call AC-130 for air support. The AC-130 will stay on the field for 20s and automatically target the enemy on the ground.
+      * 25mm GAU-12/U Equalizer
+         *	
+      * 40 mm cannon
+         *	
+      * 105 mm M102 howitzer
+         *
+   * AA-12 (alt. name)
+      * Damage:
+      * Firing rate: 
+      * Durability: 
+      * Pierce: 
+      * Capacity: 
+      * Reload Speed:
+      * Special Move: Equip your AA-12 with a dragon’s breath round for 20s. Increase reload speed by 20% and fire rate by 50% but decrease damage by 50%. Inflicts burn for 5 seconds. Any hit from these rounds will reset the timer.
+   * Accuracy International Arctic Warfare (DRP-AVP) (later)
+      * Damage:
+      * Firing rate: 
+      * Durability: 
+      * Pierce: 
+      * Capacity: 
+      * Reload Speed:
+      * Special Move:
+   * Shoulder-mounted .50 BMG (later)
+      * Damage:
+      * Firing rate: 
+      * Durability: 
+      * Pierce: 
+      * Capacity: 
+      * Reload Speed:
+      * Special Move:
 * Hybrid (Later on)
-      * Lance Cannon
-            * Archetype: Heavy
-            * Reinforce: 100
-            * Firing rate: 85 RPM
-            * Reload time: 3s
-            * Pierce: 
-                  * Regular entities: 2
-                  * Boss entities: 0
-            * Capacity: 
-                  * 8 per “mag”
-            * Special Move:
+   * Lance Cannon
+      * Archetype: Heavy
+      * Reinforce: 100
+      * Firing rate: 85 RPM
+      * Reload time: 3s
+      * Pierce: 
+         * Regular entities: 2
+         * Boss entities: 0
+      * Capacity: 
+         * 8 per “mag”
+      * Special Move:
