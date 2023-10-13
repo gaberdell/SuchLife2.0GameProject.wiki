@@ -225,7 +225,7 @@
    * Sniper
       * Design idea: focus on long range weapon buffs (increase damage but decrease fire rate), introduce cloaking and stealth skills (i.e. increase damage while not being seen, …)
 
-#HUD
+# HUD
 &nbsp;&nbsp;&nbsp;&nbsp; Your main HUD (Heads-up display) will be located on the top left corner of the screen and display 4 things:
    * Health (Green)
    * Stamina (Yellow)
@@ -246,74 +246,74 @@
 &nbsp;&nbsp;&nbsp;&nbsp; MC’s basic movement only consist of walk and run.
 ## Perk-related movement
 &nbsp;&nbsp;&nbsp;&nbsp; Within the perk tree, the player can unlock this following movement technique:
-
-	Roll
-	Description: roll toward the direction of the cursor
-	Cooldown: 0.5s
-	I-frame: 0.1s
-	Slide
-	Description: slide toward the direction of the cursor
-	Cooldown: 0.5s
-	I-frame: none
-	Teleport
-	Description: teleport toward the direction of the cursor
-        Cooldown: 0.5s
-	I-frame: 0.1s
-	Dash
-	Description: dash toward the direction of the cursor
-	Cooldown: 0.5s
-	I-frame: none
+   * Roll
+      * Description: roll toward the direction of the cursor
+      * Cooldown: 0.5s
+      * I-frame: 0.1s
+  * Slide
+      * Description: slide toward the direction of the cursor
+      * Cooldown: 0.5s
+      * I-frame: none
+   * Teleport
+      * Description: teleport toward the direction of the cursor
+      * Cooldown: 0.5s
+      * I-frame: 0.1s
+   * Dash
+      * Description: dash toward the direction of the cursor
+      * Cooldown: 0.5s
+      * I-frame: none
 
 
 
 # Survival
 ## Survival mechanics overview
 &nbsp;&nbsp;&nbsp;&nbsp; The player will have to keep track of the MC’s survival needs. As the stats decrease, debuffs start to incur and these debuffs will carry into the hunting ground and the dungeon. There will be 3 extra resources that the player must take into consideration.
-	Hunger: Regen using food
-	100%-75%
-	+8% Health/Attack/Defense
-	+5% attack speed
-	+10% walking/running speed
-	74%-50%
-	+2% Health/Attack/Defense
-	+5% walking/running speed
-	49%-25%
-	No additional 
-	24%-1%
-	-10% Health/Attack/Defense
-	-5% attack speed
-	-5% walking/running speed 
-	-10% stamina regen rate?
-	0%
-	-20% Health/Attack/Defense/Mana/Stamina
-	-10% attack speed
-	-15% walking/running speed.
-	-20% stamina regen rate
-	Thirst: Regen using drinks
-	100%-75%
-	+10% Stamina/Mana
-	+10% mana/stamina amount regen per second
-	74%-50%
-	+5% Stamina/Mana
-	+5% mana/stamina amount regen per second
-	49%-25%
-	No additional 
-	24%-1%
-	-10% Stamina/Mana
-	-5% mana/stamina amount regen per second
-	+1 second of mana regen delay.
-	0%
-	-20% Stamina/Mana
-	-10% mana/stamina amount regen per second
-	+1.5 second of mana regen delay.
-	Sanity: Regen using sleep (Maybe something related to exp earn when doing activities)
-	100% -75%
-	Gain 10% extra EXP when doing activities.	
-	74% - 50%
-	Gain 5% extra EXP when doing activities.
-	49% - 25%
-	Do not gain any extra EXP when doing activities.
-	24% - 1% and below
-	-5% extra exp when doing activities.
-	0%
-	-10% extra exp when doing activities.
+
+* Hunger: Regen using food
+   * 100%-75%
+      * +8% Health/Attack/Defense
+      * +5% attack speed
+      * +10% walking/running speed
+   * 74%-50%
+      * +2% Health/Attack/Defense
+      * +5% walking/running speed
+   * 49%-25%
+      * No additional 
+   * 24%-1%
+      * -10% Health/Attack/Defense
+      * -5% attack speed
+      * -5% walking/running speed 
+      * -10% stamina regen rate?
+   * 0%
+      * -20% Health/Attack/Defense/Mana/Stamina
+      * -10% attack speed
+      * -15% walking/running speed.
+      * -20% stamina regen rate
+* Thirst: Regen using drinks
+   * 100%-75%
+      * +10% Stamina/Mana
+      * +10% mana/stamina amount regen per second
+   * 74%-50%
+      * +5% Stamina/Mana
+      * +5% mana/stamina amount regen per second
+   * 49%-25%
+      * No additional 
+   * 24%-1%
+      * -10% Stamina/Mana
+      * -5% mana/stamina amount regen per second
+      * +1 second of mana regen delay.
+   * 0%
+      * -20% Stamina/Mana
+      * -10% mana/stamina amount regen per second
+      * +1.5 second of mana regen delay.
+* Sanity: Regen using sleep (Maybe something related to exp earn when doing activities)
+   * 100% -75%
+      * Gain 10% extra EXP when doing activities.	
+   * 74% - 50%
+      * Gain 5% extra EXP when doing activities.
+   * 49% - 25%
+      * Do not gain any extra EXP when doing activities.
+   * 24% - 1% and below
+      * -5% extra exp when doing activities.
+   * 0%
+      * -10% extra exp when doing activities.
