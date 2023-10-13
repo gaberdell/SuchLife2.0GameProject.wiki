@@ -698,69 +698,219 @@ Archetype
       * Special Move: Slam the hammer onto the ground and stuns everything in a Cone shape for 5-7-10s and inflicts armor break for 15s.
    * Pavise shield
       * Attack: 50 + 2% of player’s max health
-*Archetype: Heavy
-*Reinforce: 100
-*Special Move: Enlarge the shield in a selected direction and provoke entities around it for 10s. During this duration, the player is locked in a selected direction. Absorb 20% of damage taken as stored energy. When the energy reaches a certain threshold, provides buffs to the wielder. Once the timer reaches 0, the buffs will be granted to the wearer base upon the current energy level.
-*1% --> 24%: empowered wielder’s next attack to deal 1-2-4% of wielder max health as true damage.
-*25% --> 50%: heal wielder for 10% of the damage absorbs and empowered wielder’s next attack to deal 2-4-8% of wielder max health as true damage.
-*51% --> 75%: heal wielder for 15% of their max health and empowered wielder’s next attack to deal 4-8-16% of wielder max health as true damage.
-*76% --> 100%: heal wielder for 25% of their max health and empowered wielder’s next attack to deal 8-16-32% of wielder max health as true damage.
-*Double-bladed Battle Axe
-*Attack: 250
-*Archetype: Heavy
-*Reinforce: 100
-*Special Move: Sacrifice 20-25-30% of your current health and gain 5-10-15% attack speed for 10s and 10-15-30% of damage (2% of the enemy’s max health as true damage per attack) dealt will be turn into health. If the current wearer’s health is less than the sacrifice threshold, the health value will automatically become 1.
-*Rapier (Please discuss this with Your leader before you implement this weapon)
-*Attack: 150
-*Archetype: Medium
-*Reinforce: 100
-*Special Move: Adopt a [counter stance](https://github.com/LordChunky/RCOSLife2.0GameProject/wiki/Equipment-Documentation/Gameplay%20Mechanics.docx) for and reflects 25-30-40% of the total incoming damage as true damage back to attacker and heal 5-10-15% of reflected damage as health. 
-*Ranged (Note: Any modern firearm will be hit-scan and have a different name to their real-life counterpart, but the design will still me like that specific modern firearm)
-*Auto pistol crossbow (Please discuss this with your leader before you implement this weapon)
-*Attack: 25
-*Firing rate: 150 RPM
-*Durability: 150
-*Pierce: 
-*Regular entities: 0
-*Boss entities: 0
-*Capacity: 20 arrows per mag
-*Reload Speed: 1.5s
-*Special Move: Marked the enemy with a [hunted](https://github.com/LordChunky/RCOSLife2.0GameProject/wiki/Equipment-Documentation/Gameplay%20Mechanics.docx) mark for 5s. Any projectile fire from the caster and hit the enemy with the Hunted mark will be dealt damage (applied damage + 0.5-0.75-1% of the enemy’s max health as true damage)
-*Dual crossbow: an auto crossbow with a mag from the top and a mag below. It is basically 2 crossbow slaps together, and one of the crossbows is upside down.
-*Attack: 50
-*Firing rate: 300 RPM
-*Durability: 200
-*Pierce: 
-*Regular entities: 0
-*Boss entities: 0
-*Capacity: 40 arrows per 2 mags
-*Reload Speed: 2.5s
-*Special Move: Fire a barrage of arrows into the air and the arrow landed in a large rectangular area but in a wave style of pattern (landed from t8he front to the back). Any enemy hit will be dealt damage ((applied damage*0.5) + 0.5-1-2% of the enemy’s max health as true damage and inflict them with “Armor break” for 10s.
-*Multi-Muskets
-*Attack: 75
-*Firing rate: ??? RPM
-*Durability: 150
-*Pierce: 
-*Regular entities: 0
-*Boss entities: 0
-*Capacity: 4 round (because you have 4 muskets on you)
-*Reload Speed: 3 seconds per musket.
-*Special Move: Summon a ship that crashes into the selected location, deal damage ((applied damage*3) + 3-3.5-5% of the enemy’s max health as true damage) in a large circular area and stun everyone in the circle for 3-4-5s (depend on how close the enemy is relative to the center of the circle). There will be sub circle corresponding to the stun time.
-*Blunderbuss
-*Attack: 150
-*Firing rate: ??? RPM
-*Durability: 200
-*Pierce: 
-*Regular entities: 0
-*Boss entities: 0
-*Capacity: 1 shot
-*Reload Speed: 4s per shot
-*Special Move: Summon a pirate ship that fires into a large rectangle area in a wave pattern, deal damage ((applied damage*2) + 0.5-1-2% of the enemy’s max health as true damage) and inflict burn for 10 seconds and stuns for 2 seconds.
+      * Archetype: Heavy
+      * Reinforce: 100
+      * Special Move: Enlarge the shield in a selected direction and provoke entities around it for 10s. During this duration, the player is locked in a selected direction. Absorb 20% of damage taken as stored energy. When the energy reaches a certain threshold, provides buffs to the wielder. Once the timer reaches 0, the buffs will be granted to the wearer base upon the current energy level.
+         * 1% --> 24%: empowered wielder’s next attack to deal 1-2-4% of wielder max health as true damage.
+         * 25% --> 50%: heal wielder for 10% of the damage absorbs and empowered wielder’s next attack to deal 2-4-8% of wielder max health as true damage.
+         * 51% --> 75%: heal wielder for 15% of their max health and empowered wielder’s next attack to deal 4-8-16% of wielder max health as true damage.
+         * 76% --> 100%: heal wielder for 25% of their max health and empowered wielder’s next attack to deal 8-16-32% of wielder max health as true damage.
+   * Double-bladed Battle Axe
+      * Attack: 250
+      * Archetype: Heavy
+      * Reinforce: 100
+      * Special Move: Sacrifice 20-25-30% of your current health and gain 5-10-15% attack speed for 10s and 10-15-30% of damage (2% of the enemy’s max health as true damage per attack) dealt will be turn into health. If the current wearer’s health is less than the sacrifice threshold, the health value will automatically become 1.
+   * Rapier (Please discuss this with Your leader before you implement this weapon)
+      * Attack: 150
+      * Archetype: Medium
+      * Reinforce: 100
+      * Special Move: Adopt a [counter stance](https://github.com/LordChunky/RCOSLife2.0GameProject/wiki/Equipment-Documentation/Gameplay%20Mechanics.docx) for and reflects 25-30-40% of the total incoming damage as true damage back to attacker and heal 5-10-15% of reflected damage as health. 
+
+* Ranged (Note: Any modern firearm will be hit-scan and have a different name to their real-life counterpart, but the design will still me like that specific modern firearm)
+   * Auto pistol crossbow (Please discuss this with your leader before you implement this weapon)
+      * Attack: 25
+      * Firing rate: 150 RPM
+      * Durability: 150
+      * Pierce: 
+         * Regular entities: 0
+         * Boss entities: 0
+      * Capacity: 20 arrows per mag
+      * Reload Speed: 1.5s
+      * Special Move: Marked the enemy with a [hunted](https://github.com/LordChunky/RCOSLife2.0GameProject/wiki/Equipment-Documentation/Gameplay%20Mechanics.docx) mark for 5s. Any projectile fire from the caster and hit the enemy with the Hunted mark will be dealt damage (applied damage + 0.5-0.75-1% of the enemy’s max health as true damage)
+   * Dual crossbow: an auto crossbow with a mag from the top and a mag below. It is basically 2 crossbow slaps together, and one of the crossbows is upside down.
+      * Attack: 50
+      * Firing rate: 300 RPM
+      * Durability: 200
+      * Pierce: 
+         * Regular entities: 0
+         * Boss entities: 0
+      * Capacity: 40 arrows per 2 mags
+      * Reload Speed: 2.5s
+      * Special Move: Fire a barrage of arrows into the air and the arrow landed in a large rectangular area but in a wave style of pattern (landed from the front to the back). Any enemy hit will be dealt damage ((applied damage*0.5) + 0.5-1-2% of the enemy’s max health as true damage and inflict them with “Armor break” for 10s.
+   * Multi-Muskets
+      * Attack: 75
+      * Firing rate: ??? RPM
+      * Durability: 150
+      * Pierce: 
+         * Regular entities: 0
+         * Boss entities: 0
+      * Capacity: 4 round (because you have 4 muskets on you)
+      * Reload Speed: 3 seconds per musket.
+      * Special Move: Summon a ship that crashes into the selected location, deal damage ((applied damage*3) + 3-3.5-5% of the enemy’s max health as true damage) in a large circular area and stun everyone in the circle for 3-4-5s (depend on how close the enemy is relative to the center of the circle). There will be sub circle corresponding to the stun time.
+   * Blunderbuss
+      * Attack: 150
+      * Firing rate: ??? RPM
+      * Durability: 200
+      * Pierce: 
+         * Regular entities: 0
+         * Boss entities: 0
+      * Capacity: 1 shot
+      * Reload Speed: 4s per shot
+      * Special Move: Summon a pirate ship that fires into a large rectangle area in a wave pattern, deal damage ((applied damage*2) + 0.5-1-2% of the enemy’s max health as true damage) and inflict burn for 10 seconds and stuns for 2 seconds.
 
 
 
 # Tools Info
+&nbsp;&nbsp;&nbsp;&nbsp; Tools cannot deal damage and they only have durability meter and “efficiency rating” based on the material. The Durability meter measures the # of action performed before durability reaches 0 and “efficiency rating” will measure how long does it takes to complete a task with that tool. Once a tool reaches Iron, it can no longer break, but it will have efficiency debuffs when reaches certain durability thresholds.
+
+** Tools
+1. Axe
+2. Pickaxe
+3. Hoes
+4. Scythe
+5. Sickle
+6. Shovel
+7. Fishing Rod
+8. Watering Bucket
+
+** Stat Chart
+&nbsp;&nbsp;&nbsp;&nbsp; Durability (Dur.) = # of usage before durability reaches 0; Proficiency (Prof.) = Stamina cost per tool usage.
+
+|     Tool    |     Axe    |  |     Pickaxe    |  |     Hoes    |  |     Scythe    |  |     Sickle    |  |     Shovel    |  |     Fishing rod    |  |     Watering   bucket    |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|     Dur.    |     Wood    |     150    |     Wood    |     150    |     Wood    |     150    |     Wood    |     150    |     Wood    |     150    |     Wood    |     150    |     Wood    |     150    |     Wood    |     150    |
+|  |     Stone    |     250    |     Stone    |     250    |     Stone    |     250    |     Stone    |     250    |     Stone    |     250    |     Stone    |     250    |     Stone    |     250    |     Stone    |     250    |
+|  |     Iron    |     300    |     Iron    |     300    |     Iron    |     300    |     Iron    |     300    |     Iron    |     300    |     Iron    |     300    |     Iron    |     300    |     Iron    |     300    |
+|  |     Alloy    |     700    |     Alloy    |     700    |     Alloy    |     700    |     Alloy    |     700    |     Alloy    |     700    |     Alloy    |     700    |     Alloy    |     700    |     Alloy    |     700    |
+|     Prof.    |     Wood    |     10    |     Wood    |     10    |     Wood    |     10    |     Wood    |     10    |     Wood    |     10    |     Wood    |     10    |     Wood    |     10    |     Wood    |     10    |
+|  |     Stone    |     8    |     Stone    |     8    |     Stone    |     8    |     Stone    |     8    |     Stone    |     8    |     Stone    |     8    |     Stone    |     8    |     Stone    |     8    |
+|  |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |     Iron    |     6    |
+|  |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |     Alloy    |     2    |
+
+** Durability Debuffs chart
+&nbsp;&nbsp;&nbsp;&nbsp; As durability decrease, the stamina cost per tool usage increases. The increase will be added into the based Proficiency above.
+|     Durability   (%)    |     100 – 75    |     74 – 50    |     49 -25    |     24 – 0    |
+|---|---|---|---|---|
+|     Wood    |     +0    |     +1    |     +2    |     +4    |
+|     Stone    |     +0    |     +1    |     +2    |     +4    |
+|     Iron    |     +0    |     +1    |     +2    |     +4    |
+|     Alloy    |     +0    |     +1    |     +2    |     +4    |
+
 
 # Weapon and Tools slots
+&nbsp;&nbsp;&nbsp;&nbsp; You can only carry one weapon at a time and cannot switch out during combat. For tools, you will have a wheel menu for quick switch, but there will be a limited amount tools you can quick switch. The Wheel menu only have 5 slots for you to select your tools. You cannot switch the tools that you are equipping on your hand. You can either put the tools away and then switch tools out of the wheel menu or scroll to the empty space.
 
 # Experimental Weapons
+&nbsp;&nbsp;&nbsp;&nbsp; DO  NOT IMPLEMENT THESE WEAPON NOW. This is for later in the development.
+   * Deagle (Hand Cannon)
+      * Damage:
+      * Firing rate: 270 RPM
+      * Durability: 150
+      * Pierce: 
+            * Regular entities: 0
+            * Boss entities: 0
+      * Capacity: 8+1
+      * Reload Speed: 2s
+      * Special Move: Gain a second Deagle on your off-hand, granted both Deagle with an armor-piercing round and infinite magazine capacity for 10s. Armor-piercing round can go through regular entities and boss, ricochet if it hits a wall or obstacles, and will “disappear” after 5 seconds.
+      * AK-47 (atl. name)
+            * Damage:
+            * Firing rate: 600 RPM
+            * Durability: 200
+            * Pierce: 
+                  * Regular entities: 1
+                  * Boss entities: 0
+            * Capacity: 30+1
+            * Reload Speed: 3.5s
+            * Special Move: Intoxicate yourself with a clear liquid. Gain a second copy of your weapon on the offhand, infinite capacity, increase fire rate by 50%, increase attack by 200%, but invert your control scheme for 10s.
+                  * Second option: Call in a barrage of artillery. Damage ((applied damage*2) + 2.5-3-5% of the enemy’s max health as true damage) enemy in multiple circular area. 
+      * CETME Ameli (alt. name)
+            * Damage:
+            * Firing rate: 900 RPM
+            * Durability: 200
+            * Pierce: 
+                  * Regular entities: 1
+                  * Boss entities: 0
+            * Capacity: 150+1 rounds
+            * Reload Speed: 5s
+            * Special Move: You turn yourself into a bunker for 15s. You gain infinite ammo, increase fire rate by 50%, and lay a minefield in a large rectangular area in front of you and reduce damage taken by 50%. You will be stationary and only be able to fire 180 degrees right in front of you.
+      * M2 Browning (alt. name)
+            * Damage:
+            * Firing rate: 550 RPM
+            * Durability: 200
+            * Pierce: 
+                  * Regular entities: 2
+                  * Boss entities: 0
+            * Capacity: 150+1 rounds
+            * Reload Speed: 8s
+            * Special Move: Spawn a fully functional M2 Bradley vehicle. This vehicle’s armament cannot crit and applied damage is subject to reduction due to the enemy’s armor. The vehicle will passively lose 167 health every second. When the health reaches 0, the vehicle will be destroyed.
+                  * Health: 50,000
+                  * Defense: 10,000
+                  * Main weapon: Chain Gun
+                        * Fire rate: 200 RPM
+                        * Base damage: 5,000
+                  * Secondary weapon: Anti-armor missile
+                        * Base damage: 10,000
+                        * Cooldown: 20s
+                        * Status effect inflicts armor break for 10s.
+      * Shovel-propelled grenade: Cause aoe damage (alt. name)
+            * Damage:
+            * Firing rate: 15 RPM
+            * Durability: 150
+            * Pierce: 
+                  * Regular entities: 0
+                  * Boss entities: 0
+            * Capacity: 1
+            * Reload Speed: 4s
+            * Special Move: Drop a Shovel-shaped nuke. Deal 20% of individual enemy’s max health as true damage. Inflicts Radiation for 10s
+      * Carl Gustaf recoilless rifle: cause smaller AOE damage than Shovel-propelled grenade (later)
+            * Damage:
+            * Firing rate: 8 RPM
+            * Durability: 200
+            * Pierce: 
+                  * Regular entities: 2
+                  * Boss entities: 0
+            * Capacity: 1
+            * Reload Speed: 7s
+            * Special Move: Call AC-130 for air support. The AC-130 will stay on the field for 20s and automatically target the enemy on the ground.
+            * 25mm GAU-12/U Equalizer
+                  *	
+            * 40 mm cannon
+                  *	
+            * 105 mm M102 howitzer
+	          *
+      * AA-12 (alt. name)
+            * Damage:
+            * Firing rate: 
+            * Durability: 
+            * Pierce: 
+            * Capacity: 
+            * Reload Speed:
+            * Special Move: Equip your AA-12 with a dragon’s breath round for 20s. Increase reload speed by 20% and fire rate by 50% but decrease damage by 50%. Inflicts burn for 5 seconds. Any hit from these rounds will reset the timer.
+      * Accuracy International Arctic Warfare (DRP-AVP) (later)
+            * Damage:
+            * Firing rate: 
+            * Durability: 
+            * Pierce: 
+            * Capacity: 
+            * Reload Speed:
+            * Special Move:
+      * Shoulder-mounted .50 BMG (later)
+           * Damage:
+            * Firing rate: 
+            * Durability: 
+            * Pierce: 
+            * Capacity: 
+            * Reload Speed:
+            * Special Move:
+* Hybrid (Later on)
+      * Lance Cannon
+            * Archetype: Heavy
+            * Reinforce: 100
+            * Firing rate: 85 RPM
+            * Reload time: 3s
+            * Pierce: 
+                  * Regular entities: 2
+                  * Boss entities: 0
+            * Capacity: 
+                  * 8 per “mag”
+            * Special Move:
