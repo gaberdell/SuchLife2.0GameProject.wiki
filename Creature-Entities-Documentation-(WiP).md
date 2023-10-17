@@ -19,12 +19,26 @@ Entities that are immediately become hostile when the player or human NPC near t
       - Defense: 500
       - Crit chance: 15%
       - Crit damage: 150%
+      - Range: Medium - Long
    - Attack pattern
       - Shoot arrows toward the player when the player are in range
+   - Special ability:
+      - None
 * Skeleton Swordman
    - s
 * Zombie
-   - s
+   - Stats
+      - Attack: 1000
+      - Health: 5000
+      - Defense: 750
+      - Crit chance: 15%
+      - Crit damage: 150%
+      - Range: Melee
+   - Attack pattern
+      - Move toward the player when they are in detection range.
+      - Deal damage to player by touching them
+   - Special ability:
+      - When health fall below 50%, increase defense by 50%
 * Insects (this is too general, think of a specific creature)
    - Giant versions of bugs like spiders, beetles, and bees
    - Poisonous attacks
