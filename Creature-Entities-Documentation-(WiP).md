@@ -11,6 +11,19 @@ Entities that are immediately become hostile when the player or human NPC near t
    * Attack in groups using daggers
    * Found in early game zones
 
+* Hellhound
+   - Behavior: Chase the player when in detection range.
+   - Stats
+      - Attack: 400
+      - Health: 1000
+      - Defense: 500
+      - Crit chance: 15%
+      - Crit damage: 150%
+   - Attack pattern
+      - Deal damage to player by touching them
+   - Special ability:
+      - Increase movement speed by 50% and gain the ability to spit fireball when health falls below 50%
+
 * Skeleton Bowman
    - Behavior: Medium speed and low-level mob. Can travel alone or in a group. Low attack damage but can shoot projectile at a distance and quick attack speed.
    - Stats
@@ -19,7 +32,6 @@ Entities that are immediately become hostile when the player or human NPC near t
       - Defense: 500
       - Crit chance: 15%
       - Crit damage: 150%
-      - Range: Medium - Long
    - Attack pattern
       - Shoot arrows toward the player when the player are in range
    - Special ability:
@@ -34,7 +46,6 @@ Entities that are immediately become hostile when the player or human NPC near t
       - Defense: 750
       - Crit chance: 15%
       - Crit damage: 150%
-      - Range: Melee
    - Attack pattern
       - Deal damage to player by touching them
    - Special ability:
