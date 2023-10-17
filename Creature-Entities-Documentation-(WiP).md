@@ -12,7 +12,7 @@ Entities that are immediately become hostile when the player or human NPC near t
    * Found in early game zones
 
 * Skeleton Bowman
-   - Description: Medium speed and low-level mob. Can travel alone or in a group. Low attack damage but can shoot projectile at a distance and quick attack speed.
+   - Behavior: Medium speed and low-level mob. Can travel alone or in a group. Low attack damage but can shoot projectile at a distance and quick attack speed.
    - Stats
       - Attack: 400
       - Health: 2000
@@ -27,6 +27,7 @@ Entities that are immediately become hostile when the player or human NPC near t
 * Skeleton Swordman
    - s
 * Zombie
+   - Behavior: Move toward the player when they are in detection range.
    - Stats
       - Attack: 1000
       - Health: 5000
@@ -35,7 +36,6 @@ Entities that are immediately become hostile when the player or human NPC near t
       - Crit damage: 150%
       - Range: Melee
    - Attack pattern
-      - Move toward the player when they are in detection range.
       - Deal damage to player by touching them
    - Special ability:
       - When health fall below 50%, increase defense by 50%
