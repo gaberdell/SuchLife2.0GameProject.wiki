@@ -8,6 +8,7 @@ Note: All of the calculations are subject to balancing in the future.
    - Provide entities with physical damage reduction.
    - Gear with ‘Armor’ stats will decrease damage taken.
    - For any subsequent defense_buff, add it into the enemy_defense (enemy_defense + defense_buff + defense_buff + …)
-      - Formula: $({1.25 \over {(enemy_defense+defense_buff)*(1-def_reduction_coef) \over 375)} + 1.5}) + 0.1$
+      - Formula: 
+$({1.25 \over {(enemy_defense+defense_buff)*(1-def_reduction_coef) \over 375)} + 1.5}) + 0.1$
 
 
