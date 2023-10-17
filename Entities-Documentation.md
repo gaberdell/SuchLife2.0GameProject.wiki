@@ -1,7 +1,5 @@
 # Entities Documentation
-
-* Overview
-
+## Overview
 This document covers the various entities that players will encounter in the world. Entities include creatures, NPCs, and interactive objects.
 
 * Creatures
