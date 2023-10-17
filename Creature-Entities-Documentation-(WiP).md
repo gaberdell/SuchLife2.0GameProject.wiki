@@ -5,8 +5,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; This document covers the various entities that players will encounter in the world. Entities include creatures, NPCs, and interactive objects.
 
 # Mobs (Hostile)
-&nbsp;&nbsp;&nbsp;&nbsp; Entities that are immediately become hostile when the player or human NPC near them.
-
+Entities that are immediately become hostile when the player or human NPC near them.
 * Goblins
    * Common low level enemies 
    * Attack in groups using daggers
@@ -22,13 +21,11 @@
       - Crit damage: 150%
    - Attack pattern
       - Shoot arrows toward the player when the player are in range
-
 * Skeleton Swordman
-   - 
+   - s
 * Zombie
-   - 
-
-* Insects (this is too general, think of a specific creature
+   - s
+* Insects (this is too general, think of a specific creature)
    - Giant versions of bugs like spiders, beetles, and bees
    - Poisonous attacks
    - Found underground and forests
@@ -39,7 +36,7 @@
 
 
 # Mobs (Neutral)
-&nbsp;&nbsp;&nbsp;&nbsp; Only become hostile when attacked by the player or human NPC.
+Only become hostile when attacked by the player or human NPC.
 * Wolves 
    - Fast moving predators 
    - Hunt in packs
