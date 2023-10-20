@@ -47,5 +47,39 @@ There will be 2 types of damage:
    - “Missed” Crit-ed damage
       - ((totalAttack * critDamageMul * skillDamageIncrease) * 2.5) * 0.5
    - “Missed” Non-crit damage
-      - ((totalAttack  * skillDamageIncrease) * 2.5) * 0.5
-&nbsp;&nbsp;&nbsp;&nbsp; Note: Since we have hybrid weapons, there will be melee damage and ranged damage. We can consider both to be a separate source of damage. For example, if a Lance cannon have a base stat (melee) of 20 and base stat (ranged) of 10, and if the player uses a melee move and deal a “Missed” Non-crit damage, the [totalAttack](#applied-damage-calculations) equation is above and the overall damage would be (total_attack*skill_damage_increase)*2.5)*0.5
+      - ((totalAttack  * skillDamageIncrease) * 2.5) * 0.5 <br>
+<!-- -->
+&nbsp;&nbsp;&nbsp;&nbsp; Note: Since we have hybrid weapons, there will be melee damage and ranged damage. We can consider both to be a separate source of damage. For example, if a Lance cannon have a base stat (melee) of 20 and base stat (ranged) of 10, and if the player uses a melee move and deal a “Missed” Non-crit damage, the [totalAttack](#applied-damage-calculations) equation is above and the overall damage would be (totalAttack * skillDamageIncrease) * 2.5) * 0.5.
+
+## Crit chance (Crit) and Crit damage (CDmg)
+&nbsp;&nbsp;&nbsp;&nbsp; Crit chance and crit damage will be in percentage when display play on the UI. For calculation, CDmg will be a non-negative integer (CDmg / 100). The cap for Crit is 100% and CDmg is 400%, with any excess stats will be lowered to the limit.
+
+
+## Bargaining and persuading
+&nbsp;&nbsp;&nbsp;&nbsp; MC can do Persuading and bargaining action to a merchant-type NPC, which will allow the MC to buy/sell item at lower/higher price or even establish “supply chain” if the MC choose to follow the merchant path. Chances of success depend on the relationship between the MC and the client. There will be 2 types of bargaining:
+* Face-to-face: 
+   - You will have to directly travel to the location and meet up with the client.
+   - Must go through speech check every time you meet up, but it allows you to improve your relationship (increase/decrease affinity).
+   - Must wait 4 in-games days for a reply after travel and meet-up.
+* Send an offer:
+   - Does not have to travel to the client, can do it on-the-go.
+   - Does not increase/decrease affinity.
+   - Must wait for 2 days for a reply.
+
+## Debuffs
+Note: DoT (Damage over Time)
+- Hunted: Any projectile firing from the caster will start to home onto the marked enemy.
+- Armor break: Decrease defense stat by 50%
+- Burn (DoT): Deal (applied damage * 2) per second.
+- Bleed (DoT): Deal 2% of enemy max health per second
+- Radiation (DoT): Reduce 1% of max health every second, health reduction cannot go pass 60% of the original health value.
+
+
+## Buffs
+- Counter Stance: While adopting the counter stance, you will reduce the damage taken to yourself by 95% in a half-circle in the direction of your cursor. You can move around and look around while in the counter stance. You will also have a resource meter which will indicate when your counter stance wears out. The reflection area of effect would be in an elongated rectangle. You have 2 options:
+   - Let the counter stance automatically reflect the damage for you by just not holding any button.
+      - Resource drain rate: 5 points/s
+   - Hold it in by pressing a button of your choice. Once the timer runs out, you will reflect 40% of the total damage absorbed toward the direction of your cursor.
+      - Resource drain rate: 8 points/s
+
+
