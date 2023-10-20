@@ -48,4 +48,4 @@ There will be 2 types of damage:
       - ((totalAttack * critDamageMul * skillDamageIncrease) * 2.5) * 0.5
    - “Missed” Non-crit damage
       - ((totalAttack  * skillDamageIncrease) * 2.5) * 0.5
-&nbsp;&nbsp;&nbsp;&nbsp; Note: Since we have hybrid weapons, there will be melee damage and ranged damage. We can consider both to be a separate source of damage. For example, if a Lance cannon have a base stat (melee) of 20 and base stat (ranged) of 10, and if the player uses a melee move and deal a “Missed” Non-crit damage, the [totalAttack](#applied_damage_calculations) equation is above and the overall damage would be (total_attack*skill_damage_increase)*2.5)*0.5
+&nbsp;&nbsp;&nbsp;&nbsp; Note: Since we have hybrid weapons, there will be melee damage and ranged damage. We can consider both to be a separate source of damage. For example, if a Lance cannon have a base stat (melee) of 20 and base stat (ranged) of 10, and if the player uses a melee move and deal a “Missed” Non-crit damage, the [totalAttack](#applied-damage-calculations) equation is above and the overall damage would be (total_attack*skill_damage_increase)*2.5)*0.5
