@@ -1,3 +1,4 @@
+Note: All of the calculations are subject to balancing in the future. More will be add in later as the development continues
 # Main character Info
 &nbsp;&nbsp;&nbsp;&nbsp; The main character is what the player controls. The MC’s stats will increase linearly until reaching the level cap. The current level cap is level 100 for MC’s level and level 10 for sub-stats.
 
