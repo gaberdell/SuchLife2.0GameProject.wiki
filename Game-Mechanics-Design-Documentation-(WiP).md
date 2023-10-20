@@ -26,7 +26,26 @@ Note: All of the calculations are subject to balancing in the future. More will 
 ## Applied Damage calculations
 Terminology:
 1. baseAttack: MC’s base attack at the current level
-2. RarityAdditionalAttack: "rarity additional attack" chart in [Equipment Documentation](https://github.com/LordChunky/RCOSLife2.0GameProject/wiki/Equipment-Documentation#weapon-rarity) document
-3. weapon_attack: attack stat of the weapon
-4. equipment_attack: MC’s base attack + attack stats increase after equipping armor pieces.
-5. total_attack = (base_attack + equipment_attack + weapon_attack + rarity_additional_attack) * attack_buff
+2. rarityAdditionalAttack: "Rarity additional attack" chart in [Equipment Documentation](https://github.com/LordChunky/RCOSLife2.0GameProject/wiki/Equipment-Documentation#weapon-rarity) document
+3. weaponAttack: attack stat of the weapon
+4. equipmentAttack: MC’s base attack + attack stats increase after equipping armor pieces.
+5. totalAttack = (baseAttack + equipmentAttack + weaponAttack + rarityAdditionalAttack) * attackBuff
+6. skillDamageIncrease: the additional damage increase of individual skill.
+
+
+There will be 2 types of damage:
+- True damage: Directly deduct your health without going through the mitigation calculation. Will not factor in crit rate and crit damage.
+   - Hit Damage
+      - (totalAttack * skillDamageIncrease) * 2.5
+   - “Missed” Damage
+      - ((totalAttack * skillDamageIncrease) * 2.5) * 0.5
+- Blunt Damage: Damage that must go through mitigation calculation before deducting it from the health pool. For any subsequent attack_buff, add it into the attack (attackBuff + attackBbuff + attackBuff + … ). There are 4 types of Blunt Damage:  	
+   - Hit Crit-ed Damage
+      - ((baseAttack + (totalAttack * critDamageMul))* skillDamageIncrease)*2.5
+   - Hit Non-crit damage
+      - (totalAttack * skillDamageIncrease) * 2.5
+   - “Missed” Crit-ed damage
+      - ((totalAttack * critDamageMul * skillDamageIncrease) * 2.5) * 0.5
+   - “Missed” Non-crit damage
+      - ((totalAttack  * skillDamageIncrease) * 2.5) * 0.5
+&nbsp;&nbsp;&nbsp;&nbsp; Note: Since we have hybrid weapons, there will be melee damage and ranged damage. We can consider both to be a separate source of damage. For example, if a Lance cannon have a base stat (melee) of 20 and base stat (ranged) of 10, and if the player uses a melee move and deal a “Missed” Non-crit damage, the [totalAttack](#applied_damage_calculations) equation is above and the overall damage would be (total_attack*skill_damage_increase)*2.5)*0.5
