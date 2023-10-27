@@ -406,7 +406,7 @@ Armor only includes the item that the MC wears. All the equipment will have stat
 |  |     %CDmg    |          |     %CDmg    |     %Crit    |     %Crit    |     %Crit    |
 |  |          |          |          |     %CDmg    |     %CDmg    |     %CDmg    |
 
-<ins>**Possible Substats according to equipment**</ins> (Give this an explaination)
+<ins>**Possible Substats according to equipment**</ins> (Give this an explanation)
 |     # of substat    |     1 --> 2    |     2 --> 3    |     3 --> 4    |     4 --> 5    |
 |---|---|---|---|---|
 |     Gloves    |     11.11%    |     12.50%    |     14.29%    |     16.67%    |
