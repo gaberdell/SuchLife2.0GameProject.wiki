@@ -90,6 +90,9 @@
 ## Substats Rolling Range calculation
 &nbsp;&nbsp;&nbsp;&nbsp; Adding any new substat through equipment enhancement will be done using this formula: ${1 \over t - n - 1}$, where ‘t’ is the total number of substats, and ‘n’ is the number of substats that is already in that gear and number 1 there is the main stat. You cannot have duplicate substats and the newly added substat cannot be the same as the main stat. For example, a ring has an %Atk main stats and 3 other substats. There are total of 12 substats, including %Atk and 3 other substats. According to the formula, chances of getting a substat x = ${1 \over 12 - 3 - 1}$ = ${1 \over 8}$. As there are more substats, the chance of getting substat ‘x’ will increase.
 
+## Weapon Substats
+(Add in this)
+
 ## Substats increase probability
 <ins>**Attack**</ins>
 |     Grade    |     Surplus    |  |     Common    |  |     Uncommon    |  |     Epic    |  |     Legendary    |  |     Mythic    |  |
