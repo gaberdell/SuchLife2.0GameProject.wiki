@@ -406,16 +406,6 @@ Armor only includes the item that the MC wears. All the equipment will have stat
 |  |     %CDmg    |          |     %CDmg    |     %Crit    |     %Crit    |     %Crit    |
 |  |          |          |          |     %CDmg    |     %CDmg    |     %CDmg    |
 
-<ins>**Possible Substats according to equipment**</ins> (Give this an explanation)
-|     # of substat    |     1 --> 2    |     2 --> 3    |     3 --> 4    |     4 --> 5    |
-|---|---|---|---|---|
-|     Gloves    |     11.11%    |     12.50%    |     14.29%    |     16.67%    |
-|     Helmet    |     12.50%    |     14.29%    |     16.67%    |     20.00%    |
-|     Chestplate    |     11.11%    |     12.50%    |     14.29%    |     16.67%    |
-|     Boots    |     10.00%    |     11.11%    |     12.50%    |     14.29%    |
-|     Ring    |     10.00%    |     11.11%    |     12.50%    |     14.29%    |
-|     Dog tag    |     10.00%    |     11.11%    |     12.50%    |     14.29%    |
-
 ## Armor Wear and Tear System
 &nbsp;&nbsp;&nbsp;&nbsp; Armor has a wear and tear mechanic where when the durability of an equipment starts to reach a certain threshold, debuffs on the piece of equipment starts to occur. You can repair the damaged equipment using the appropriate hunting material. Wear and Tear system only applies to Gloves, Helmet, Chestplate, and Boots. When calculating the repair cost (gold) and repair cost (hut material), use **ceil()**.
 
