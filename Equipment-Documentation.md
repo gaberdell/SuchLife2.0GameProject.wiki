@@ -12,6 +12,9 @@
 | Max # of sub-stats    |       3        |       3        |          3     |         4      |      4         |        5       |
 | Note    |               |               |               |               |               |      Usually have pre-determine stats         |
 
+## Drop Chance
+&nbsp;&nbsp;&nbsp;&nbsp; Surplus equipment will always appear after you open a chest or beat a boss. 
+
 <ins>**Equipment Drop Chance**</ins>
 
 |Rarity| Surplus (gray)|Common (green) |Uncommon (blue)|Epic (purple)  |Legendary (gold)|Mythic (red)  |
