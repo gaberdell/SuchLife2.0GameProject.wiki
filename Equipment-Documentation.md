@@ -20,6 +20,7 @@
 |Rarity| Surplus (gray)|Common (green) |Uncommon (blue)|Epic (purple)  |Legendary (gold)|Mythic (red)  |
 |:-----|:-:|:-:|:-:|:-:|:-:|:-:|
 |Drop Chance   |  50             |     35          |      12         |      2.5         |      0.5         |      ?       |
+| Note    |               |               |               |               |               |      Usually have pre-determine stats         |
 
 ## Crafting
 &nbsp;&nbsp;&nbsp;&nbsp; You must obtain a blueprint first before you craft your equipment. Blueprints for items from Surplus to Legendary can be obtained through research. Mythic item blueprints can only be obtained through doing boss fights. If you do not like equipment that you just craft, you can recycle it to get <ins>**floor(half)**</ins> of the hunting material back. The refund amount increases depending on the blacksmith level of the MC. When calculating the percent reduction on crafting related requirement, always use <ins>**floor()**</ins> to get the final number.
