@@ -630,7 +630,7 @@ Archetype
          * Delay until the owner can charge the weapon again 1s.
 
 ## Weapon List 
-&nbsp;&nbsp;&nbsp;&nbsp; Note: Deal damage here is just your “applied damage” calculation, which means that the true damage part is the additional damage after you finish calculating the “applied damage”. Anything with dealing damage per second or ${ {1} \over 2}$ second is just “applied damage” + true damage per 1 or ${ {1} \over 2}$ second. For multi-step ult. When the caster cast an ultimate, an animation will play, and the caster will be invincible for the duration of that animation.
+&nbsp;&nbsp;&nbsp;&nbsp; Note: Deal damage here is just your “applied damage” calculation, which means that the true damage part is the additional damage after you finish calculating the “applied damage”. Anything with dealing damage per second or ${ {1} \over 2}$ second is just “applied damage” + true damage per 1 or ${ {1} \over 2}$ second. For multi-step ult. When the caster cast an ultimate, an animation will play, and the caster will be invincible for the duration of that animation. NOTE: SPECIAL MOVE ONLY APPLIES TO MYTHIC RARITY WEAPON.
 
 * Melee
    * Spear
